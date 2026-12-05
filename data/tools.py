@@ -178,16 +178,16 @@ t("phonetic-bangla-typing","bangla-language","Phonetic Bangla Typing","Type Bang
  "Online Phonetic Bangla Typing (Avro Style) - Type Bangla Free",
  "Type Bangla online with your English keyboard. Phonetic typing like Avro: type ami bangla bolte pari and get Bangla instantly. Copy and paste anywhere.",
  "bangla typing, phonetic bangla typing, avro online, type bangla online, bangla keyboard online",
- "Type English letters the way Bangla sounds and see Bangla appear as you type. Use the cheat sheet below the box for special letters.",
+ "Type English letters the way Bangla sounds and see Bangla appear as you type. It follows the Avro Phonetic rules, so your Avro habits work here. A cheat sheet is below the box.",
  "Type in the box, for example ami tomake bhalobashi. Copy the Bangla text when done.",
- [("Is this the same as Avro?","The rules are Avro-style, so most Avro habits work. A few rare combinations can differ."),
-  ("How do I type a conjunct like ক্ষ?","Type the letters together, for example kkh gives ক্ষ and nd gives ন্দ.")])
+ [("Is this the same as Avro?","It follows the public Avro Phonetic rule set, including capital letters such as T, D and O and context rules for vowels. Avro itself has no live suggestion list here."),
+  ("How do I type a conjunct like ক্ষ?","Type the letters together, for example kkh gives ক্ষ and nd gives ন্দ. Reph is rr, so korrmo gives কর্ম.")])
 
 t("banglish-to-bangla","bangla-language","Banglish ⇄ Bangla Converter","Turn Banglish into Bangla script, or Bangla into Banglish.",
  "Banglish to Bangla Converter (Romanized Bangla ⇄ Bangla)",
  "Convert Banglish (Bangla written in English letters) into Bangla script, or convert Bangla text to Banglish. Free and instant.",
  "banglish to bangla, bangla to banglish, transliteration bangla, romanized bangla converter",
- "Paste Banglish such as ami bhalo achi to get Bangla, or switch direction to romanize Bangla text.",
+ "Paste Banglish such as ami banglay gan gai to get Bangla using Avro Phonetic rules, or switch direction to romanize Bangla text.",
  "Pick the direction, paste your text and copy the result.",
  [("Why is my Banglish not exact?","Banglish has no single spelling rule, so one sound can be written many ways. Try a more phonetic spelling if a word looks wrong."),
   ("Does it work offline?","Yes, once the page has loaded, the conversion runs in your browser.")])

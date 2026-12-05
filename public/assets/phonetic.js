@@ -1,30 +1,29 @@
 (function(){
 const PO=window.PO=window.PO||{tools:{}};
-const H="্";
-const CONS={kkh:"ক্ষ",ngg:"ঙ্গ",nj:"ঞ্জ",nc:"ঞ্চ",chh:"ছ",kh:"খ",gh:"ঘ",Ng:"ঙ",ch:"চ",jh:"ঝ",Th:"ঠ",Dh:"ঢ",th:"থ",dh:"ধ",ph:"ফ",bh:"ভ",sh:"শ",Sh:"ষ",Rh:"ঢ়",
- k:"ক",g:"গ",c:"চ",j:"জ",T:"ট",D:"ড",N:"ণ",t:"ত",d:"দ",n:"ন",p:"প",f:"ফ",b:"ব",m:"ম",z:"য",r:"র",l:"ল",s:"স",S:"শ",h:"হ",R:"ড়",y:"য়",v:"ভ",w:"ও",q:"ক",x:"ক্স",Z:"য"};
-const VOW={rri:["ঋ","ৃ"],oi:["ঐ","ৈ"],ou:["ঔ","ৌ"],ii:["ঈ","ী"],uu:["ঊ","ূ"],aa:["আ","া"],a:["আ","া"],i:["ই","ি"],I:["ঈ","ী"],u:["উ","ু"],U:["ঊ","ূ"],e:["এ","ে"],O:["ও","ো"],o:["অ",""]};
-const SPEC={":":"ঃ","^":"ঁ",".":"।","$":"৳"};
-const ck=Object.keys(CONS).sort((a,b)=>b.length-a.length),vk=Object.keys(VOW).sort((a,b)=>b.length-a.length);
-const isL=c=>/[A-Za-z]/.test(c||"");
+/* Avro Phonetic rules: longest match wins, with prefix/suffix context rules. */
+const SIMPLE=[["psh","পশ"],["bhl","ভ্ল"],["bdh","ব্ধ"],["bj","ব্জ"],["bd","ব্দ"],["bb","ব্ব"],["bl","ব্ল"],["bh","ভ"],["vl","ভ্ল"],["b","ব"],["v","ভ"],["cNG","চ্ঞ"],["cch","চ্ছ"],["cc","চ্চ"],["ch","ছ"],["c","চ"],["dhn","ধ্ন"],["dhm","ধ্ম"],["dgh","দ্ঘ"],["ddh","দ্ধ"],["dbh","দ্ভ"],["dv","দ্ভ"],["dm","দ্ম"],["DD","ড্ড"],["Dh","ঢ"],["dh","ধ"],["dg","দ্গ"],["dd","দ্দ"],["D","ড"],["d","দ"],["ghn","ঘ্ন"],["Ghn","ঘ্ন"],["gdh","গ্ধ"],["Gdh","গ্ধ"],["gN","গ্ণ"],["GN","গ্ণ"],["gn","গ্ন"],["Gn","গ্ন"],["gm","গ্ম"],["Gm","গ্ম"],["gl","গ্ল"],["Gl","গ্ল"],["gg","জ্ঞ"],["GG","জ্ঞ"],["Gg","জ্ঞ"],["gG","জ্ঞ"],["gh","ঘ"],["Gh","ঘ"],["g","গ"],["G","গ"],["hN","হ্ণ"],["hn","হ্ন"],["hm","হ্ম"],["hl","হ্ল"],["h","হ"],["jjh","জ্ঝ"],["jNG","জ্ঞ"],["jh","ঝ"],["jj","জ্জ"],["j","জ"],["J","জ"],["kkhN","ক্ষ্ণ"],["kShN","ক্ষ্ণ"],["kkhm","ক্ষ্ম"],["kShm","ক্ষ্ম"],["kxN","ক্ষ্ণ"],["kxm","ক্ষ্ম"],["kkh","ক্ষ"],["kSh","ক্ষ"],["ksh","কশ"],["kx","ক্ষ"],["kk","ক্ক"],["kT","ক্ট"],["kt","ক্ত"],["kl","ক্ল"],["ks","ক্স"],["kh","খ"],["k","ক"],["lbh","ল্ভ"],["ldh","ল্ধ"],["lkh","লখ"],["lgh","লঘ"],["lph","লফ"],["lk","ল্ক"],["lg","ল্গ"],["lT","ল্ট"],["lD","ল্ড"],["lp","ল্প"],["lv","ল্ভ"],["lm","ল্ম"],["ll","ল্ল"],["lb","ল্ব"],["l","ল"],["mth","ম্থ"],["mph","ম্ফ"],["mbh","ম্ভ"],["mpl","মপ্ল"],["mn","ম্ন"],["mp","ম্প"],["mv","ম্ভ"],["mm","ম্ম"],["ml","ম্ল"],["mb","ম্ব"],["mf","ম্ফ"],["m","ম"],["NgkSh","ঙ্ক্ষ"],["Ngkkh","ঙ্ক্ষ"],["NGch","ঞ্ছ"],["Nggh","ঙ্ঘ"],["Ngkh","ঙ্খ"],["NGjh","ঞ্ঝ"],["ngOU","ঙ্গৌ"],["ngOI","ঙ্গৈ"],["Ngkx","ঙ্ক্ষ"],["NGc","ঞ্চ"],["nch","ঞ্ছ"],["njh","ঞ্ঝ"],["ngh","ঙ্ঘ"],["Ngk","ঙ্ক"],["Ngx","ঙ্ষ"],["Ngg","ঙ্গ"],["Ngm","ঙ্ম"],["NGj","ঞ্জ"],["ndh","ন্ধ"],["nTh","ন্ঠ"],["NTh","ণ্ঠ"],["nth","ন্থ"],["nkh","ঙ্খ"],["ngo","ঙ্গ"],["nga","ঙ্গা"],["ngi","ঙ্গি"],["ngI","ঙ্গী"],["ngu","ঙ্গু"],["ngU","ঙ্গূ"],["nge","ঙ্গে"],["ngO","ঙ্গো"],["NDh","ণ্ঢ"],["nsh","নশ"],["Ngr","ঙর"],["NGr","ঞর"],["ngr","ংর"],["nj","ঞ্জ"],["Ng","ঙ"],["NG","ঞ"],["nk","ঙ্ক"],["ng","ং"],["nn","ন্ন"],["NN","ণ্ণ"],["Nn","ণ্ন"],["nm","ন্ম"],["Nm","ণ্ম"],["nd","ন্দ"],["nT","ন্ট"],["NT","ণ্ট"],["nD","ন্ড"],["ND","ণ্ড"],["nt","ন্ত"],["ns","ন্স"],["nc","ঞ্চ"],["n","ন"],["N","ণ"],["OI`","ৈ"],["OU`","ৌ"],["O`","ো"],["phl","ফ্ল"],["pT","প্ট"],["pt","প্ত"],["pn","প্ন"],["pp","প্প"],["pl","প্ল"],["ps","প্স"],["ph","ফ"],["fl","ফ্ল"],["f","ফ"],["p","প"],["rri`","ৃ"],["rrZ","রর\u200d্য"],["rry","রর\u200d্য"],["Rg","ড়্গ"],["Rh","ঢ়"],["R","ড়"],["shch","শ্ছ"],["ShTh","ষ্ঠ"],["Shph","ষ্ফ"],["Sch","শ্ছ"],["skl","স্ক্ল"],["skh","স্খ"],["sth","স্থ"],["sph","স্ফ"],["shc","শ্চ"],["sht","শ্ত"],["shn","শ্ন"],["shm","শ্ম"],["shl","শ্ল"],["Shk","ষ্ক"],["ShT","ষ্ট"],["ShN","ষ্ণ"],["Shp","ষ্প"],["Shf","ষ্ফ"],["Shm","ষ্ম"],["spl","স্প্ল"],["sk","স্ক"],["Sc","শ্চ"],["sT","স্ট"],["st","স্ত"],["sn","স্ন"],["sp","স্প"],["sf","স্ফ"],["sm","স্ম"],["sl","স্ল"],["sh","শ"],["St","শ্ত"],["Sn","শ্ন"],["Sm","শ্ম"],["Sl","শ্ল"],["Sh","ষ"],["s","স"],["S","শ"],["oo`","ু"],["oZ","অ্য"],["tth","ত্থ"],["t``","ৎ"],["TT","ট্ট"],["Tm","ট্ম"],["Th","ঠ"],["tn","ত্ন"],["tm","ত্ম"],["th","থ"],["tt","ত্ত"],["T","ট"],["t","ত"],["aZ","অ্যা"],["AZ","অ্যা"],["a`","া"],["A`","া"],["i`","ি"],["I`","ী"],["u`","ু"],["U`","ূ"],["ee`","ী"],["e`","ে"],["z","য"],["Z","্য"],["Y","য়"],["q","ক"],["0","০"],["1","১"],["2","২"],["3","৩"],["4","৪"],["5","৫"],["6","৬"],["7","৭"],["8","৮"],["9","৯"],["...","..."],[".`","."],["..","।।"],[":`",":"],[":","ঃ"],["^`","^"],["^","ঁ"],[",,","্\u200c"],[",",","],["$","৳"],["`",""],["o`",""]];
+const COMPLEX=[["O","ো",[["!P:c"],"ও"],[["P:p"],"ও"]],["OI","ৈ",[["!P:c"],"ঐ"],[["P:p"],"ঐ"]],["OU","ৌ",[["!P:c"],"ঔ"],[["P:p"],"ঔ"]],["rri","ৃ",[["!P:c"],"ঋ"],[["P:p"],"ঋ"]],["rZ","র\u200d্য",[["P:c","!P:=r","!P:=y","!P:=w","!P:=x"],"্র্য"]],["ry","র\u200d্য",[["P:c","!P:=r","!P:=y","!P:=w","!P:=x"],"্র্য"]],["rr","রর",[["!P:c","!S:v","!S:=r","!S:p"],"র্"],[["P:c","!P:=r"],"্রর"]],["r","র",[["P:c","!P:=r","!P:=y","!P:=w","!P:=x","!P:=Z"],"্র"]],["oo","ু",[["!P:c","!S:=`"],"উ"],[["P:p","!S:=`"],"উ"]],["o","",[["P:v","!P:=o"],"ও"],[["P:v","P:=o"],"অ"],[["P:p"],"অ"]],["a","া",[["P:p","!S:=`"],"আ"],[["!P:c","!P:=a","!S:=`"],"য়া"],[["P:=a","!S:=`"],"আ"]],["i","ি",[["!P:c","!S:=`"],"ই"],[["P:p","!S:=`"],"ই"]],["I","ী",[["!P:c","!S:=`"],"ঈ"],[["P:p","!S:=`"],"ঈ"]],["u","ু",[["!P:c","!S:=`"],"উ"],[["P:p","!S:=`"],"উ"]],["U","ূ",[["!P:c","!S:=`"],"ঊ"],[["P:p","!S:=`"],"ঊ"]],["ee","ী",[["!P:c","!S:=`"],"ঈ"],[["P:p","!S:=`"],"ঈ"]],["e","ে",[["!P:c","!S:=`"],"এ"],[["P:p","!S:=`"],"এ"]],["y","্য",[["!P:c","!P:p"],"য়"],[["P:p"],"ইয়"]],["w","ও",[["P:p","S:v"],"ওয়"],[["P:c"],"্ব"]],["x","ক্স",[["P:p"],"এক্স"]],[".","।",[["S:n"],"."]]];
+const CS="oiudgjnrstyz",VOW="aeiou",CON="bcdfghjklmnpqrstvwxyz";
+const T=new Map();let MAX=0;
+for(const [f,r] of SIMPLE){T.set(f,{d:r,rules:[]});MAX=Math.max(MAX,f.length)}
+for(const [f,d,...rules] of COMPLEX){T.set(f,{d,rules});MAX=Math.max(MAX,f.length)}
+const isV=c=>c!==""&&VOW.includes(c.toLowerCase()),isC=c=>c!==""&&CON.includes(c.toLowerCase()),isN=c=>c!==""&&/[0-9]/.test(c),isP=c=>!isV(c)&&!isC(c);
+function cond(s,x,start,end){
+ let neg=false;if(s[0]==="!"){neg=true;s=s.slice(1)}
+ const pre=s[0]==="P",kind=s.slice(2);let ok;
+ const chk=pre?(start>0?x[start-1]:""):(end<x.length?x[end]:"");
+ if(kind==="p")ok=(pre&&start===0)||(!pre&&end>=x.length)||isP(chk);
+ else if(kind==="v")ok=isV(chk);else if(kind==="c")ok=isC(chk);else if(kind==="n")ok=isN(chk);
+ else{const v=kind.slice(1);ok=pre?x.substring(start-v.length,start)===v:x.substring(end,end+v.length)===v}
+ return neg?!ok:ok}
 PO.toBangla=function(src){
- let out="",i=0,cons=false,kar=false;
- while(i<src.length){
-  const rest=src.slice(i),ch=src[i];
-  if(ch==="`"){cons=false;kar=false;i++;continue}
-  if(rest.startsWith("ng")&&!/^ngg/.test(rest)){out+="ং";cons=false;kar=false;i+=2;continue}
-  let m=ck.find(k=>rest.startsWith(k));
-  if(m){let v=CONS[m];if(m==="y"&&cons)v="য";if(cons)out+=H;out+=v;cons=true;kar=false;i+=m.length;continue}
-  m=vk.find(k=>rest.startsWith(k));
-  if(m){let v=VOW[m];
-   if(m==="o"){const next=src[i+1];
-    if(cons&&(!isL(next)||kar)){out+="ো"}else if(cons){/* inherent */}else out+=v[0];
-   }else out+=cons?v[1]:v[0];
-   kar=cons&&m!=="o";cons=false;i+=m.length;continue}
-  if(SPEC[ch]){out+=SPEC[ch];cons=false;kar=false;i++;continue}
-  if(/[0-9]/.test(ch)){out+="০১২৩৪৫৬৭৮৯"[+ch];cons=false;kar=false;i++;continue}
-  out+=ch;cons=false;kar=false;i++;
- }
+ let x="";for(const ch of src){const l=ch.toLowerCase();x+=CS.includes(l)?ch:l}
+ let out="",i=0;
+ while(i<x.length){let done=false;
+  for(let n=Math.min(MAX,x.length-i);n>=1;n--){const p=T.get(x.substr(i,n));if(!p)continue;
+   let rep=p.d;for(const [cs,r] of p.rules){if(cs.every(c=>cond(c,x,i,i+n))){rep=r;break}}
+   out+=rep;i+=n;done=true;break}
+  if(!done){out+=x[i];i++}}
  return out};
 const RC={"ক":"k","খ":"kh","গ":"g","ঘ":"gh","ঙ":"ng","চ":"ch","ছ":"chh","জ":"j","ঝ":"jh","ঞ":"n","ট":"t","ঠ":"th","ড":"d","ঢ":"dh","ণ":"n","ত":"t","থ":"th","দ":"d","ধ":"dh","ন":"n","প":"p","ফ":"ph","ব":"b","ভ":"bh","ম":"m","য":"j","র":"r","ল":"l","শ":"sh","ষ":"sh","স":"s","হ":"h","ৎ":"t","ং":"ng","ঃ":"h","ঁ":"n"};
 const RV={"অ":"o","আ":"a","ই":"i","ঈ":"i","উ":"u","ঊ":"u","ঋ":"ri","এ":"e","ঐ":"oi","ও":"o","ঔ":"ou"};

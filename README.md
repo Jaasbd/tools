@@ -35,6 +35,10 @@ Run this after you change `data/tools.py` or `build.py`, then commit. Tool logic
 8. Custom domain: Pages project > Custom domains > add `prothomalo.tech`.
 9. Open `https://prothomalo.tech/admin` and sign in.
 
+## Result link hub
+
+Result pages live in `data/results.py` (one entry per page). After editing run `python3 build.py`. Official addresses can be changed without a rebuild in Admin > Results hub. For live lookup (for example medical results) see `worker/README.md`.
+
 ## After launch
 
 1. Admin > SEO & tracking: add Google Analytics ID and Search Console token.

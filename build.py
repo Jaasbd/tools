@@ -3,6 +3,7 @@
 import json, os, shutil, sys, datetime, html
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "data"))
 from tools import CATS, T
+import results  # noqa: F401  (adds result hub pages to T)
 
 SITE = "https://prothomalo.tech"
 NAME = "prothomalo.tech"
@@ -67,7 +68,7 @@ def header():
 <a class="brand" href="/" aria-label="{NAME} home"><img src="/assets/logo-64.png" width="36" height="36" alt=""><span>prothomalo<b>.tech</b></span></a>
 <nav class="primary" aria-label="Main">
 <button class="tools-btn" data-act="tools" aria-expanded="false" aria-controls="mega"><i></i>All tools</button>
-<a href="/category/taka-finance/">Taka &amp; Finance</a><a href="/category/bangla-language/">Bangla</a><a href="/category/date-religion/">Dates</a><a href="/category/education/">Education</a>
+<a href="/category/taka-finance/">Taka &amp; Finance</a><a href="/category/bangla-language/">Bangla</a><a href="/category/date-religion/">Dates</a><a href="/category/education/">Education</a><a href="/category/results/">Results</a>
 </nav>
 <button class="search-btn" data-act="search" aria-label="Search tools"><span>Search tools</span><kbd>Ctrl K</kbd></button>
 <button class="icon-btn" data-act="theme" aria-label="Switch light or dark theme">{I_THEME}</button>
@@ -177,7 +178,7 @@ def build_tools():
 <div class="toolbox" style="--c:{c['color']}"><div id="tool" data-slug="{t['slug']}"><noscript>This tool needs JavaScript. Please turn it on in your browser.</noscript></div></div>
 <div class="adslot" data-slot="after-tool"></div>
 <section class="content"><h2>How to use</h2><p>{e(t['how'])}</p><h2>Frequently asked questions</h2>{faqs}
-<p class="note">Results are estimates for general information, not legal, tax or financial advice.</p></section>
+<p class="note">{"Only the official site shows your final result. Always confirm there." if t.get("kind") == "result" else "Results are estimates for general information, not legal, tax or financial advice."}</p></section>
 </div>
 <aside class="side"><div class="panel" style="--c:{c['color']}"><h3>More tools</h3><ul>{rel_html}</ul></div><div class="adslot" data-slot="sidebar"></div></aside>
 </div></main>"""
@@ -189,7 +190,7 @@ def build_tools():
             {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faqs"]]})
         deps = "".join(f'<script src="/assets/{d}.js" defer></script>' for d in DEPS.get(t["slug"], []))
-        scripts = deps + f'<script src="/assets/tools/{t["slug"]}.js" defer></script>'
+        scripts = deps + ('<script src="/assets/result-hub.js" defer></script>' if t.get("kind") == "result" else f'<script src="/assets/tools/{t["slug"]}.js" defer></script>')
         page(p, t["title"] + " | " + NAME if len(t["title"]) < 52 else t["title"], t["desc"], body, extra=extra, scripts=scripts)
 
 # ---------- static pages ----------
@@ -239,6 +240,7 @@ def build_seo():
     write("_routes.json", json.dumps({"version": 1, "include": ["/*"], "exclude": ["/assets/*", "/logo.png", "/og-image.png", "/favicon.ico", "/apple-touch-icon.png", "/sitemap.xml", "/robots.txt"]}, indent=1))
     write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=86400\n")
     idx = [{"n": t["name"], "u": f"/tools/{t['slug']}/", "c": CAT[t["cat"]]["name"], "k": t["kw"] + ", " + t["short"], "s": t["slug"], "t": t["title"], "d": t["desc"]} for t in T]
+    write("assets/results.json", json.dumps({t["slug"]: {"name": t["name"], "url": t["url"], "group": t["group"], "fields": t["fields"], "rf": t["rf"], "fetchable": t["fetchable"], "captcha": t["captcha"], "verify": t["verify"], "note": t["note"]} for t in T if t.get("kind") == "result"}, ensure_ascii=False))
     write("assets/search-index.json", json.dumps(idx, ensure_ascii=False))
 
 if __name__ == "__main__":

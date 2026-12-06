@@ -1,0 +1,27 @@
+PO.tool("application-generator",r=>{
+const today=new Date(),dd=String(today.getDate()).padStart(2,"0")+"/"+String(today.getMonth()+1).padStart(2,"0")+"/"+today.getFullYear();
+const T={
+ school:{n:"School leave",f:[["name","Your name"],["cls","Class","Nine"],["roll","Roll number"],["school","School name"],["days","Number of days","2"],["from","Leave starts on",dd],["reason","Reason","illness"]],
+  en:v=>`To\nThe Head Teacher\n${v.school}\n\nSubject: Application for ${v.days} day(s) of leave\n\nRespectfully,\nI am a regular student of Class ${v.cls}, Roll No. ${v.roll}, of your school. Due to ${v.reason}, I will not be able to attend school for ${v.days} day(s) from ${v.from}.\n\nI therefore request you to kindly grant me leave for these days.\n\nYours obediently,\n${v.name}\nClass: ${v.cls}\nRoll: ${v.roll}\nDate: ${dd}`,
+  bn:v=>`বরাবর,\nপ্রধান শিক্ষক\n${v.school}\n\nবিষয়: ${v.days} দিনের ছুটির জন্য আবেদন।\n\nজনাব,\nসবিনয় নিবেদন এই যে, আমি আপনার বিদ্যালয়ের ${v.cls} শ্রেণির (রোল নং ${v.roll}) একজন নিয়মিত শিক্ষার্থী। ${v.reason} আমি ${v.from} তারিখ থেকে ${v.days} দিন বিদ্যালয়ে উপস্থিত থাকতে পারব না।\n\nঅতএব, মহোদয়ের নিকট বিনীত প্রার্থনা, উক্ত ${v.days} দিনের ছুটি মঞ্জুর করতে আপনার মর্জি হয়।\n\nবিনীত\n${v.name}\nশ্রেণি: ${v.cls}\nরোল: ${v.roll}\nতারিখ: ${dd}`,
+  ph:{bn:{reason:"শারীরিক অসুস্থতার কারণে",cls:"নবম",days:"২"},en:{}}},
+ office:{n:"Office leave",f:[["name","Your name"],["des","Designation"],["office","Office or company name"],["auth","Addressed to (title)","Head of Administration"],["days","Number of days","3"],["from","Leave starts on",dd],["reason","Reason","a family matter"]],
+  en:v=>`To\n${v.auth}\n${v.office}\n\nSubject: Application for ${v.days} day(s) of leave\n\nDear Sir/Madam,\nI am working as ${v.des} in ${v.office}. Due to ${v.reason}, I will not be able to attend office for ${v.days} day(s) from ${v.from}.\n\nI kindly request you to grant me leave for this period.\n\nSincerely,\n${v.name}\n${v.des}\nDate: ${dd}`,
+  bn:v=>`বরাবর,\n${v.auth}\n${v.office}\n\nবিষয়: ${v.days} দিনের ছুটির আবেদন।\n\nজনাব,\nযথাবিহিত সম্মানপূর্বক বিনীত নিবেদন এই যে, আমি ${v.office}-এ ${v.des} পদে কর্মরত আছি। ${v.reason} আমি ${v.from} তারিখ থেকে ${v.days} দিন অফিসে উপস্থিত থাকতে পারব না।\n\nঅতএব, উক্ত সময়ের জন্য আমাকে ছুটি মঞ্জুর করতে আপনার মর্জি হয়।\n\nবিনীত\n${v.name}\n${v.des}\nতারিখ: ${dd}`,
+  ph:{bn:{reason:"পারিবারিক জরুরি প্রয়োজনে",auth:"ব্যবস্থাপক",days:"৩"},en:{}}},
+ job:{n:"Job application",f:[["name","Your name"],["pos","Position applied for"],["co","Company name"],["edu","Education","B.Sc. in CSE, 2024"],["exp","Experience","1 year as a sales executive"],["addr","Address"],["ph","Mobile number"],["em","Email"]],
+  en:v=>`To\nThe Manager, Human Resources\n${v.co}\n\nSubject: Application for the post of ${v.pos}\n\nDear Sir/Madam,\nI came to know that your organization is looking for a ${v.pos}. I would like to apply for this post.\n\nEducation: ${v.edu}\nExperience: ${v.exp}\nAddress: ${v.addr}\nMobile: ${v.ph}\nEmail: ${v.em}\n\nIf given the opportunity, I will perform my duties with sincerity and hard work. I have attached my CV for your kind consideration.\n\nYours faithfully,\n${v.name}\nDate: ${dd}`,
+  bn:v=>`বরাবর,\nব্যবস্থাপক, মানবসম্পদ বিভাগ\n${v.co}\n\nবিষয়: ${v.pos} পদের জন্য আবেদন।\n\nজনাব,\nবিনীত নিবেদন এই যে, আমি জানতে পেরেছি আপনার প্রতিষ্ঠানে ${v.pos} পদে লোক নিয়োগ দেওয়া হচ্ছে। আমি উক্ত পদে আবেদন করছি।\n\nশিক্ষাগত যোগ্যতা: ${v.edu}\nঅভিজ্ঞতা: ${v.exp}\nঠিকানা: ${v.addr}\nমোবাইল: ${v.ph}\nইমেইল: ${v.em}\n\nসুযোগ পেলে আমি আন্তরিকতা ও পরিশ্রমের সাথে দায়িত্ব পালন করব। আমার সিভি সংযুক্ত করলাম।\n\nবিনীত\n${v.name}\nতারিখ: ${dd}`,
+  ph:{bn:{edu:"বিএসসি, ২০২৪",exp:"১ বছরের কাজের অভিজ্ঞতা"},en:{}}}};
+let kind="school",lang="en";
+r.innerHTML=`<div class="noprint"><div class="f"><div class="fld"><label for="k">Application type</label><select id="k">${Object.entries(T).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join("")}</select></div><div class="fld"><label for="l">Language</label><select id="l"><option value="en">English</option><option value="bn">Bangla</option></select></div></div><div class="f" id="fs" style="margin-top:12px"></div></div>
+<div class="fld" style="margin-top:14px"><label for="out" class="noprint">Your draft (you can edit it)</label><textarea id="out" class="noprint" style="min-height:340px;font-size:16px;line-height:1.6"></textarea><div id="pv" style="display:none;white-space:pre-wrap;font:16px/1.7 var(--bf)"></div></div>
+<div class="acts noprint"><button class="btn" id="c">Copy</button><button class="btn alt" id="p">Print</button></div>
+<style>@media print{#pv{display:block!important}}</style>`;
+const q=s=>r.querySelector(s);
+function form(){const t=T[kind],ph=(t.ph[lang]||{});q("#fs").innerHTML=t.f.map(([id,l,d])=>`<div class="fld"><label for="f_${id}">${l}</label><input id="f_${id}" value="${PO.esc(ph[id]!==undefined?ph[id]:(lang==="en"?(d||""):(["days","from"].includes(id)?(d||""):"")))}" placeholder="${PO.esc(ph[id]||d||"")}"></div>`).join("");gen()}
+function gen(){const v={};T[kind].f.forEach(([id])=>{const x=q("#f_"+id);v[id]=(x&&x.value.trim())||"............"});q("#out").value=T[kind][lang](v);q("#pv").textContent=q("#out").value}
+q("#k").onchange=()=>{kind=q("#k").value;form()};q("#l").onchange=()=>{lang=q("#l").value;form()};
+q("#fs").addEventListener("input",gen);q("#out").addEventListener("input",()=>{q("#pv").textContent=q("#out").value});
+q("#c").onclick=e=>PO.copy(q("#out").value,e.target);q("#p").onclick=()=>{q("#pv").textContent=q("#out").value;window.print()};form();
+});

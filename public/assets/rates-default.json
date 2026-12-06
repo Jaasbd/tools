@@ -1,0 +1,19 @@
+{
+  "updated": "2026-12-05",
+  "vat_rates": [15, 10, 7.5, 5],
+  "tax": {
+    "fy": "Slabs for income year 2025-26",
+    "free": {"general": 375000, "female": 425000, "senior": 425000, "disabled": 475000, "freedom_fighter": 500000},
+    "slabs": [[300000, 5], [400000, 10], [500000, 15], [2000000, 20], [null, 25]],
+    "min_tax": {"dhaka_ctg": 5000, "other_city": 4000, "other": 3000}
+  },
+  "mfs": [
+    {"name": "bKash (agent cash out)", "pct": 1.85},
+    {"name": "Nagad (agent cash out)", "pct": 1.85},
+    {"name": "Rocket (agent cash out)", "pct": 1.8}
+  ],
+  "zakat": {"silver_nisab_g": 612.36, "gold_nisab_g": 87.48, "rate": 2.5, "bhori_g": 11.664},
+  "land": {"katha_sqft": 720, "bigha_katha": 20},
+  "salary": {"ot_divisor": 208, "ot_multiplier": 2},
+  "fdr": {"source_tax": 10}
+}

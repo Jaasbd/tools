@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | prothomalo.tech</title><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"><link rel="stylesheet" href="/assets/site.css">
+<style>
+body{background:var(--bg)}.shell{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
+nav.side{background:#06121f;padding:18px 12px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px}
+nav.side .b{display:flex;gap:9px;align-items:center;color:#fff;font:700 17px var(--hf);padding:6px 8px 16px}nav.side .b img{border-radius:9px}
+nav.side button{text-align:left;border:0;background:none;color:#b9c9d8;padding:10px 12px;border-radius:10px;font:500 15px var(--bf);cursor:pointer}
+nav.side button:hover{background:#10243a;color:#fff}nav.side button[aria-current=page]{background:var(--cyan);color:#06121f;font-weight:600}
+nav.side .sp{flex:1}main{padding:26px 30px 60px;max-width:900px}h1{font:700 28px var(--hf);margin:0 0 6px}p.sub{color:var(--muted);margin:0 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin-bottom:16px}.card h2{font:700 18px var(--hf);margin:0 0 12px}
+.fld{margin-bottom:14px}.fld small{display:block;margin-top:4px}.fld textarea{min-height:110px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.msg{padding:10px 14px;border-radius:10px;margin:12px 0;font-weight:500}.msg.ok{background:#dff5e8;color:#145c36}.msg.err{background:#fde3e5;color:#8d1220}
+.login{max-width:400px;margin:12vh auto;padding:0 16px}.chk{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.dot{width:12px;height:12px;border-radius:50%;background:var(--line);flex:none}.dot.on{background:#1f7a4d}
+.trow{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;padding:14px 0;border-top:1px solid var(--line)}.trow h3{margin:0;font:700 16px var(--hf)}.trow .g{grid-column:2}
+.kr{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:end;padding:14px 0;border-top:1px solid var(--line)}.kr .fld{margin:0}.tag{font-size:12.5px;border-radius:999px;padding:2px 10px;background:var(--soft)}.tag.on{background:#dff5e8;color:#145c36}
+@media(max-width:760px){.shell{grid-template-columns:1fr}nav.side{position:static;height:auto;flex-direction:row;flex-wrap:wrap}nav.side .b,nav.side .sp{display:none}main{padding:18px 14px 60px}}
+</style></head><body>
+<div id="app"></div>
+<script>
+const $=(s,r=document)=>r.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function api(route,method="GET",body){const r=await fetch("/api/admin/"+route,{method,headers:{"content-type":"application/json","x-requested-with":"po-admin"},body:body?JSON.stringify(body):undefined,credentials:"same-origin"});
+ let d={};try{d=await r.json()}catch{}if(!r.ok){const e=new Error(d.error||"Request failed ("+r.status+")");e.status=r.status;throw e}return d}
+const app=$("#app");let me=null,site={},tab="overview";
+const TABS=[["overview","Overview"],["general","General"],["seo","SEO & tracking"],["ads","Ads"],["tools","Tools"],["results","Results hub"],["rates","Rates & data"],["keys","API keys"],["account","Account"]];
+function flash(el,t,ok=true){el.innerHTML=`<div class="msg ${ok?"ok":"err"}" role="status">${esc(t)}</div>`;if(ok)setTimeout(()=>{el.innerHTML=""},4000)}
+function loginView(err=""){app.innerHTML=`<form class="login card" id="lf"><h1>Admin sign in</h1><p class="sub">prothomalo.tech</p>
+<div class="fld"><label for="e">Email</label><input id="e" type="email" autocomplete="username" required></div><div class="fld"><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" required></div>
+<div id="m">${err?`<div class="msg err">${esc(err)}</div>`:""}</div><button class="btn" type="submit">Sign in</button></form>`;
+ $("#lf").onsubmit=async e=>{e.preventDefault();try{await api("login","POST",{email:$("#e").value,password:$("#p").value});boot()}catch(x){$("#m").innerHTML=`<div class="msg err">${esc(x.message)}</div>`}}}
+function shell(){app.innerHTML=`<div class="shell"><nav class="side" aria-label="Admin"><div class="b"><img src="/assets/logo-64.png" width="30" height="30" alt="">Admin</div>${TABS.map(([k,l])=>`<button data-t="${k}" ${k===tab?'aria-current="page"':""}>${l}</button>`).join("")}<div class="sp"></div><button id="lo">Sign out</button></nav><main id="v"></main></div>`;
+ app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{tab=b.dataset.t;shell();view()});$("#lo").onclick=async()=>{await api("logout","POST",{}).catch(()=>{});me=null;loginView()}}
+async function view(){const v=$("#v");v.innerHTML="<p>Loading…</p>";try{await VIEWS[tab](v)}catch(e){if(e.status===401){loginView("Session ended. Sign in again.")}else v.innerHTML=`<div class="msg err">${esc(e.message)}</div>`}}
+const F=(id,l,val,o={})=>`<div class="fld"><label for="${id}">${l}</label>${o.area?`<textarea id="${id}" ${o.ph?`placeholder="${esc(o.ph)}"`:""}>${esc(val)}</textarea>`:`<input id="${id}" value="${esc(val)}" ${o.ph?`placeholder="${esc(o.ph)}"`:""} autocomplete="off">`}${o.h?`<small>${o.h}</small>`:""}</div>`;
+const g=id=>$("#"+id).value;
+async function saveSite(patch,m){const next={...site,...patch};await api("site","PUT",next);site=next;flash(m,"Saved. Changes go live within about 30 seconds.")}
+const VIEWS={
+async overview(v){site=await api("site");const k=await api("keys"),c=(ok,t,h="")=>`<div class="chk"><span class="dot ${ok?"on":""}"></span><div><b>${t}</b>${h?`<br><small class="lbl">${h}</small>`:""}</div></div>`;
+ v.innerHTML=`<h1>Overview</h1><p class="sub">Signed in as ${esc(me.email)}</p><div class="card"><h2>Setup checklist</h2>
+ ${c(me.secret_ok,"APP_SECRET is set","Needed to store API keys safely. Add it under Pages > Settings > Variables and secrets.")}
+ ${c(!!site.ga4_id,"Google Analytics connected","SEO & tracking tab")}${c(!!site.gsc_verification,"Search Console verified","SEO & tracking tab, or verify by DNS in Search Console")}${c(!!site.adsense_client,"AdSense connected","Ads tab")}${c(!!site.ads_txt,"ads.txt added","Ads tab")}</div>
+ <div class="card"><h2>Quick links</h2><p><a href="/sitemap.xml" target="_blank" rel="noopener">sitemap.xml</a> · <a href="/robots.txt" target="_blank" rel="noopener">robots.txt</a> · <a href="/ads.txt" target="_blank" rel="noopener">ads.txt</a> · <a href="/" target="_blank" rel="noopener">View site</a></p></div>`},
+async general(v){site=await api("site");const s=site.social||{};
+ v.innerHTML=`<h1>General</h1><p class="sub">Announcement banner and social links in the footer.</p><div class="card">
+ ${F("announcement","Announcement banner",site.announcement,{h:"Shown at the top of every page. Leave empty to hide."})}
+ ${F("fb","Facebook page URL",s.facebook,{ph:"https://facebook.com/yourpage"})}${F("yt","YouTube URL",s.youtube,{ph:"https://youtube.com/@yourchannel"})}${F("tg","Telegram URL",s.telegram,{ph:"https://t.me/yourchannel"})}${F("ig","Instagram URL",s.instagram)}${F("xx","X (Twitter) URL",s.x)}
+ <button class="btn" id="sv">Save</button><div id="m"></div></div>`;
+ $("#sv").onclick=()=>saveSite({announcement:g("announcement"),social:{facebook:g("fb"),youtube:g("yt"),telegram:g("tg"),instagram:g("ig"),x:g("xx")}},$("#m")).catch(e=>flash($("#m"),e.message,false))},
+async seo(v){site=await api("site");
+ v.innerHTML=`<h1>SEO & tracking</h1><p class="sub">Connect Google tools. Only the ID is needed; the site adds the code for you.</p><div class="card"><h2>Google Analytics 4</h2>${F("ga","Measurement ID",site.ga4_id,{ph:"G-XXXXXXXXXX",h:"Analytics > Admin > Data streams > your web stream."})}</div>
+ <div class="card"><h2>Search Console and Bing</h2>${F("gsc","Google verification token",site.gsc_verification,{h:"Only the content value from the meta tag, not the whole tag."})}${F("bing","Bing verification token",site.bing_verification)}</div>
+ <div class="card"><h2>Custom code (advanced)</h2>${F("hc","Add to &lt;head&gt;",site.head_code,{area:1,h:"Paste full script tags, for example Meta Pixel or Clarity. Runs on every page."})}${F("bc","Add before &lt;/body&gt;",site.body_code,{area:1})}</div>
+ <button class="btn" id="sv">Save</button><div id="m"></div>`;
+ $("#sv").onclick=()=>saveSite({ga4_id:g("ga"),gsc_verification:g("gsc"),bing_verification:g("bing"),head_code:g("hc"),body_code:g("bc")},$("#m")).catch(e=>flash($("#m"),e.message,false))},
+async ads(v){site=await api("site");
+ v.innerHTML=`<h1>Ads</h1><p class="sub">Google AdSense. Ad slots appear below each tool and in the sidebar once a slot ID is set.</p><div class="card">
+ ${F("pub","Publisher ID",site.adsense_client,{ph:"ca-pub-1234567890123456",h:"Loads the AdSense script on every page and adds the verification meta tag."})}
+ ${F("slot","Ad unit slot ID",site.adsense_slot,{ph:"1234567890",h:"A responsive display ad unit from AdSense > Ads > By ad unit. Leave empty to show no manual ad slots."})}
+ ${F("ads","ads.txt content",site.ads_txt,{area:1,ph:"google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0",h:"Served at /ads.txt."})}
+ <button class="btn" id="sv">Save</button><div id="m"></div></div>`;
+ $("#sv").onclick=()=>saveSite({adsense_client:g("pub"),adsense_slot:g("slot"),ads_txt:g("ads")},$("#m")).catch(e=>flash($("#m"),e.message,false))},
+async tools(v){const [idx,ov]=await Promise.all([fetch("/assets/search-index.json").then(r=>r.json()),api("tools")]);
+ v.innerHTML=`<h1>Tools</h1><p class="sub">Turn a tool off, or change the page title and description used by search engines. Leave a field empty to keep the default.</p><div class="card">${idx.map(t=>{const o=ov[t.s]||{};return `<div class="trow" data-s="${t.s}"><input type="checkbox" class="en" ${o.enabled===false?"":"checked"} aria-label="Enabled: ${esc(t.n)}"><h3>${esc(t.n)} <span class="tag">${esc(t.c)}</span></h3>
+ <div class="g"><div class="fld"><label>Page title</label><input class="ti" value="${esc(o.title||"")}" placeholder="${esc(t.t)}"></div><div class="fld"><label>Meta description</label><textarea class="de" style="min-height:70px;font-family:inherit" placeholder="${esc(t.d)}">${esc(o.description||"")}</textarea></div></div></div>`}).join("")}
+ <button class="btn" id="sv">Save tools</button><div id="m"></div></div>`;
+ $("#sv").onclick=async()=>{const o={};v.querySelectorAll(".trow").forEach(r=>{o[r.dataset.s]={enabled:r.querySelector(".en").checked,title:r.querySelector(".ti").value,description:r.querySelector(".de").value}});
+  try{await api("tools","PUT",o);flash($("#m"),"Saved.")}catch(e){flash($("#m"),e.message,false)}}},
+async results(v){const [defs,ov]=await Promise.all([fetch("/assets/results.json").then(r=>r.json()),api("results")]);
+ v.innerHTML=`<h1>Results hub</h1><p class="sub">Each result page opens the official site after a 10 second countdown. Change an address here when an official site moves. Turn on live lookup only for results you have a Cloudflare Worker for.</p><div class="card">${Object.entries(defs).map(([s,d])=>{const o=ov[s]||{};return `<div class="trow" data-s="${s}"><input type="checkbox" class="en" ${o.enabled===false?"":"checked"} aria-label="Enabled: ${esc(d.name)}"><h3>${esc(d.name)} <span class="tag">${esc(d.group)}</span>${d.verify?' <span class="tag" style="background:#fde3e5;color:#8d1220">Check URL</span>':""}</h3>
+ <div class="g"><div class="fld"><label>Official site address</label><input class="ur" value="${esc(o.url||"")}" placeholder="${esc(d.url)}"></div>
+ ${d.fetchable?`<div class="fld"><label>Cloudflare Worker URL (live lookup)</label><input class="wu" value="${esc(o.worker_url||"")}" placeholder="https://your-worker.your-name.workers.dev"><small><label style="display:inline-flex;gap:6px;align-items:center;font-weight:500"><input type="checkbox" class="wf" ${o.fetch?"checked":""}> Show results on this site using the worker</label></small></div>`:`<small class="lbl">${d.captcha?"The official site uses a captcha, so live lookup is not possible. Visitors are sent to the official site.":"Redirect only."}</small>`}</div></div>`}).join("")}
+ <button class="btn" id="sv">Save results hub</button><div id="m"></div></div>`;
+ $("#sv").onclick=async()=>{const o={};v.querySelectorAll(".trow").forEach(r=>{const w=r.querySelector(".wu"),f=r.querySelector(".wf");o[r.dataset.s]={enabled:r.querySelector(".en").checked,url:r.querySelector(".ur").value,worker_url:w?w.value:"",fetch:f?f.checked:false}});
+  try{await api("results","PUT",o);flash($("#m"),"Saved. Changes show within a couple of minutes.")}catch(e){flash($("#m"),e.message,false)}}},
+async rates(v){const [cur,def]=await Promise.all([api("rates"),fetch("/assets/rates-default.json").then(r=>r.json())]);const has=cur.rates&&Object.keys(cur.rates).length;
+ v.innerHTML=`<h1>Rates & data</h1><p class="sub">${has?"Using your saved values.":"Using built-in defaults. Save to override."} Calculators read these values, so update them when rules change.</p><div class="card">
+ <div class="fld"><label for="js">Rates (JSON)</label><textarea id="js" style="min-height:420px" spellcheck="false">${esc(JSON.stringify(has?cur.rates:def,null,2))}</textarea>
+ <small><b>vat_rates</b>: VAT choices. <b>tax</b>: <code>free</code> thresholds, <code>slabs</code> as [band size, percent] with null for the last band, <code>min_tax</code> by area. <b>mfs</b>: cash out rate per provider in percent. <b>zakat</b>, <b>land</b>, <b>salary</b>, <b>fdr</b>: other settings.</small></div>
+ <div class="acts"><button class="btn" id="sv">Save rates</button><button class="btn alt" id="df">Load defaults into editor</button>${has?'<button class="btn alt" id="cl">Remove my overrides</button>':""}</div><div id="m"></div></div>`;
+ $("#sv").onclick=async()=>{let o;try{o=JSON.parse(g("js"))}catch(e){return flash($("#m"),"That is not valid JSON: "+e.message,false)}try{await api("rates","PUT",{rates:o});flash($("#m"),"Saved. Calculators pick this up within 5 minutes.")}catch(e){flash($("#m"),e.message,false)}};
+ $("#df").onclick=()=>{$("#js").value=JSON.stringify(def,null,2)};const cl=$("#cl");if(cl)cl.onclick=async()=>{await api("rates","PUT",{rates:null});view()}},
+async keys(v){const d=await api("keys");
+ v.innerHTML=`<h1>API keys</h1><p class="sub">Keys are encrypted and stay on the server. They are never sent to visitors' browsers.</p>${d.secret_ok?"":'<div class="msg err">APP_SECRET is not set, so keys cannot be saved yet. Add it in Cloudflare Pages > Settings > Variables and secrets, then redeploy.</div>'}
+ <div class="card">${d.keys.map(k=>`<div class="kr"><div class="fld"><label for="k_${k.name}">${esc(k.label)} <span class="tag ${k.set?"on":""}">${k.set?"Saved "+esc(k.hint):"Not set"}</span></label><input id="k_${k.name}" type="password" autocomplete="off" placeholder="${k.set?"Enter a new value to replace":"Paste API key"}"></div>
+ <div class="acts" style="margin:0"><button class="btn" data-save="${k.name}" data-label="${esc(k.label)}">Save</button>${k.set?`<button class="btn alt" data-del="${k.name}">Remove</button>`:""}</div></div>`).join("")}<div id="m"></div></div>
+ <div class="card"><h2>Add another key</h2><div class="f">${F("nn","Name",'',{ph:"my_service",h:"Lowercase letters, numbers, underscores."})}${F("nl","Label","",{ph:"What it is for"})}</div><div class="fld"><label for="nv">Key value</label><input id="nv" type="password" autocomplete="off"></div><button class="btn" id="add">Save new key</button><div id="m2"></div></div>`;
+ const done=async(p,m)=>{try{await p;view()}catch(e){flash(m,e.message,false)}};
+ v.querySelectorAll("[data-save]").forEach(b=>b.onclick=()=>{const n=b.dataset.save,val=$("#k_"+n).value;if(!val)return flash($("#m"),"Paste the key first.",false);done(api("keys","PUT",{name:n,label:b.dataset.label,value:val}),$("#m"))});
+ v.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{if(confirm("Remove this key?"))done(api("keys?name="+encodeURIComponent(b.dataset.del),"DELETE"),$("#m"))});
+ $("#add").onclick=()=>done(api("keys","PUT",{name:g("nn"),label:g("nl"),value:g("nv")}),$("#m2"))},
+async account(v){v.innerHTML=`<h1>Account</h1><p class="sub">${esc(me.email)}</p><div class="card"><h2>Change password</h2>
+ <div class="fld"><label for="c">Current password</label><input id="c" type="password" autocomplete="current-password"></div><div class="fld"><label for="n">New password</label><input id="n" type="password" autocomplete="new-password"><small>At least 12 characters.</small></div><button class="btn" id="sv">Change password</button><div id="m"></div></div>`;
+ $("#sv").onclick=async()=>{try{await api("password","POST",{current:g("c"),next:g("n")});$("#c").value=$("#n").value="";flash($("#m"),"Password changed.")}catch(e){flash($("#m"),e.message,false)}}}};
+async function boot(){try{me=await api("me");shell();view()}catch(e){loginView(e.status===401?"":e.message)}}
+boot();
+</script></body></html>

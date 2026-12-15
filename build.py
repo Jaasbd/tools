@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Static site generator for prothomalo.tech. Run: python3 build.py  (writes into ./public)"""
-import json, os, shutil, sys, datetime, html, importlib, hashlib
+import json, os, shutil, sys, datetime, html, importlib
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
 from tools import CATS, T
 import results  # noqa: F401  (adds result hub pages to T)
@@ -21,19 +21,6 @@ CONTENT_DATE_HUMAN = f"{_d.day} {_d.strftime('%B %Y')}"
 YEAR = _d.year
 CAT = {c[0]: dict(slug=c[0], name=c[1], color=c[2], desc=c[3]) for c in CATS}
 e = html.escape
-
-def _asset_ver(*names):
-    h = hashlib.md5()
-    for n in names:
-        try:
-            h.update(open(os.path.join(OUT, "assets", n), "rb").read())
-        except OSError:
-            pass
-    return h.hexdigest()[:8]
-# Version query string changes whenever the file changes, so browsers and Cloudflare never serve a stale copy.
-V_CSS = _asset_ver("site.css")
-V_JS = _asset_ver("site.js")
-V_WORDS = _asset_ver("words.js")
 
 def jd(o):
     return json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
@@ -92,7 +79,7 @@ def head(title, desc, path, extra="", robots="index,follow", keywords=""):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v={V_CSS}">
+<link rel="stylesheet" href="/assets/site.css">
 <script>try{{var t=localStorage.getItem('po-theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 {extra}
 </head><body>
@@ -140,8 +127,8 @@ def footer():
 <button data-act="search"><span>{I_SEARCH}</span>Search</button>
 <button data-act="theme"><span>{I_THEME}</span>Theme</button>
 </nav>
-<script src="/assets/site.js?v={V_JS}" defer></script>
-<script src="/assets/words.js?v={V_WORDS}" defer></script>
+<script src="/assets/site.js" defer></script>
+<script src="/assets/words.js" defer></script>
 """
 
 def page(path, title, desc, body, extra="", scripts="", robots="index,follow", keywords=""):
@@ -408,7 +395,7 @@ def build_seo():
     bots = "".join(f"User-agent: {b}\nAllow: /\nDisallow: /admin\nDisallow: /api/\n\n" for b in AI_BOTS)
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\n\n{bots}Sitemap: {SITE}/sitemap.xml\n")
     write("_routes.json", json.dumps({"version": 1, "include": ["/*"], "exclude": ["/assets/*", "/logo.png", "/og-image.png", "/favicon.ico", "/apple-touch-icon.png", "/sitemap.xml", "/robots.txt", "/llms.txt", "/llms-full.txt"]}, indent=1))
-    write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=3600, must-revalidate\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n/llms-full.txt\n  Content-Type: text/plain; charset=utf-8\n")
+    write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=86400\n/llms.txt\n  Content-Type: text/plain; charset=utf-8\n/llms-full.txt\n  Content-Type: text/plain; charset=utf-8\n")
     idx = [{"n": t["name"], "u": f"/tools/{t['slug']}/", "c": CAT[t["cat"]]["name"],
             "k": t["kw"] + ", " + t["short"] + ", " + CONTENT[t["slug"]]["bn_name"] + ", " + ", ".join(CONTENT[t["slug"]]["bn_kw"][:6]) + ", " + ", ".join(CONTENT[t["slug"]]["kw_extra"][:8]),
             "s": t["slug"], "t": t["title"], "d": t["desc"]} for t in T]

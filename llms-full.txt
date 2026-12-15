@@ -1,0 +1,2128 @@
+# prothomalo.tech - full tool reference
+
+Last reviewed: 2026-12-15. Source: https://prothomalo.tech
+
+## Taka in Words
+URL: https://prothomalo.tech/tools/taka-in-words/
+Category: Taka & Finance
+
+This free tool converts any taka amount into Bangla and English words using the lakh and crore system, with paisa read from the decimal part. Use it to write the amount in words on cheques, money receipts and bank forms. Always check that the words match the figures before signing.
+
+How to use:
+1. Type the amount in digits: Enter the taka figure. You can include commas and a decimal point, for example 1245678.50.
+2. Check the digit grouping: Confirm the number shows lakh and crore groupings so you know the tool read the right size.
+3. Read the Bangla and English words: Both versions appear together. Pick the language your cheque or form needs.
+4. Copy the words: Copy the line and paste it into your document, or write it by hand on the cheque.
+5. Compare words with figures: Make sure the written words and the numeric amount say exactly the same thing before you sign.
+
+Frequently asked questions:
+Q: Does it follow the lakh and crore system?
+A: Yes. Amounts are grouped as thousand, lakh and crore, the way Bangladeshi banks write them on cheques.
+
+Q: Is the wording valid for a bank cheque?
+A: The words follow standard usage, but always check them against the figures before signing. Banks may reject a cheque if words and figures differ.
+
+Q: How do I write one lakh taka in words?
+A: One lakh is written as One lakh taka only in English and এক লাখ টাকা মাত্র in Bangla. It equals 1,00,000, meaning one hundred thousand. Always put the figure in the amount box and the words on the line, and make sure both agree exactly.
+
+Q: How do I write one crore in words?
+A: One crore is One crore taka only, or এক কোটি টাকা মাত্র. It is written 1,00,00,000 and equals ten million. A crore is one hundred lakh, so ten crore is 10,00,00,000 and is read as ten crore.
+
+Q: Why must cheques show the amount in words?
+A: The amount in words protects against tampering because a digit can be changed easily but a written sentence is harder to alter. If figures and words differ, banks usually treat the cheque as invalid or follow their own rule on which one prevails. Check your bank's policy.
+
+Q: Which should I write first, words or figures?
+A: Both are required, and the order depends on the printed layout of the cheque. The words go on the long line and the figures go in the box. What matters is that they match. Fill both before you sign and never leave either blank.
+
+Q: How is paisa written in words?
+A: Paisa is written after taka, for example forty-five taka and twenty-five paisa only. In Bangla it is পঁয়তাল্লিশ টাকা পঁচিশ পয়সা মাত্র. One taka is 100 paisa, so the decimal part should never exceed 99.
+
+Q: Is a million the same as a lakh?
+A: No. One million is ten lakh, and one lakh is one hundred thousand. In Bangladesh documents use lakh and crore. Converting between systems by guessing leads to costly mistakes, so use the converter and check the commas.
+
+Q: Can I use this for English-only forms?
+A: Yes. The English line is standard and can be copied into invoices, vouchers and bank forms that require amount in words. Capitalise as the form requires and finish with only. Some foreign forms prefer million, so confirm the recipient's convention.
+
+Q: Why are Bangla numbers like 45 and 78 hard to write?
+A: Bangla number words are irregular from one to one hundred, so each of the 99 values has its own word rather than a tens-plus-units pattern. For example 45 is পঁয়তাল্লিশ and 78 is আটাত্তর. A tool avoids spelling slips that are common when writing by hand.
+
+Q: What if my amount has many zeros?
+A: Zero groups are simply skipped. For example 5,00,000 is five lakh and 2,00,00,000 is two crore. Count commas from the right to confirm the unit. If the tool output looks off, recheck your typed digits for a missing or extra zero.
+
+
+## Bangla ⇄ English Number Converter
+URL: https://prothomalo.tech/tools/bangla-number-converter/
+Category: Bangla Language
+
+This free converter swaps Bangla digits (০১২৩৪৫৬৭৮৯) and English digits (0123456789) in any text. Paste your text, and only the digits change while letters, commas and punctuation stay the same. It works both ways, runs in your browser, and is useful for forms, spreadsheets and documents.
+
+How to use:
+1. Paste or type your text: Put any text into the input box. It can be a single number, a paragraph, a table copied from a document, or a whole list.
+2. Read both results: The tool shows a Bangla-digit version and an English-digit version side by side. Letters and punctuation are unchanged.
+3. Pick the version you need: Use the English version for forms, Excel and apps, and the Bangla version for articles, invitations and notices.
+4. Copy the result: Press the copy button and paste the text where you need it.
+5. Check special formats: Look at decimal points, thousand separators and dates once, because some systems read the comma and the dot differently.
+
+Frequently asked questions:
+Q: Does it change the letters too?
+A: No. Only the digits 0-9 and ০-৯ are converted. Everything else is left unchanged.
+
+Q: Can I convert a number into words?
+A: Use the Taka in Words tool for that.
+
+Q: Are Bangla digits the same as English digits in value?
+A: Yes. ১ is one, ২ is two and so on up to ৯. Only the written symbol differs, not the value. A number written in Bangla digits can be converted to English digits and back without changing its meaning or its place values.
+
+Q: Why does my form reject Bangla digits?
+A: Many websites check for the ASCII digits 0-9 and treat Bangla digits as ordinary text. Convert the number to English digits first and paste it again. This is common for phone numbers, NID numbers, bank accounts and payment amounts.
+
+Q: Does Excel understand Bangla digits?
+A: No. Excel treats ০১২ as text, so formulas and sorting will not work on it. Convert the cells to English digits with this tool, paste them back, and Excel will read them as numbers.
+
+Q: How do I type Bangla digits on a keyboard?
+A: On a Bijoy or Avro Bangla keyboard layout, the number row types Bangla digits when Bangla mode is on. On a phone, switch to the Bangla keyboard and use its number row. You can also type English digits and convert them here.
+
+Q: Does this tool convert numbers into words?
+A: No. It changes the digit symbols only, so 25 becomes ২৫, not পঁচিশ. Writing a number in Bangla words needs a separate number-to-words tool, such as a Taka in Words converter.
+
+Q: Can it convert dates like ১৪/০৪/২০২৬?
+A: Yes, the digits become 14/04/2026 and the slashes stay. It does not change the calendar, so the date remains an English-calendar date. To see the same day in the Bangla calendar, use a date converter instead.
+
+Q: Is there a limit on how much text I can paste?
+A: There is no fixed limit built into the tool, and it handles normal documents quickly because it runs in your browser. Very large pastes may slow an older phone, so split huge files into sections.
+
+Q: Which Unicode block holds Bangla digits?
+A: Bangla digits are in the Bengali Unicode block, starting at U+09E6 for ০ and ending at U+09EF for ৯. They are separate characters from ASCII digits, which is why software can tell them apart and why conversion is needed.
+
+Q: Will the converter change numbers inside words?
+A: It changes every digit it finds, wherever it appears, including inside codes such as A1 or ID-45. If you want a code to stay in English digits, convert only the parts you need or fix them after copying.
+
+
+## Bangla Word & Character Counter
+URL: https://prothomalo.tech/tools/bangla-word-counter/
+Category: Bangla Language
+
+This free Bangla word counter shows words, characters with and without spaces, sentences, paragraphs and reading time as you type or paste. It counts Bangla Unicode text and mixed English text correctly, shows the Bangla-only character count, and estimates reading time at about 200 words per minute.
+
+How to use:
+1. Paste or type your text: Click the box and paste your Bangla, English or mixed text. The counts start updating immediately.
+2. Read the main counts: Check words, characters with spaces and characters without spaces. Use the one your limit refers to.
+3. Check sentences and paragraphs: Sentences and paragraphs help with essay structure and readability, and they update as you edit.
+4. Note the reading time: Reading time uses about 200 words per minute, so a 1,000-word article shows about five minutes.
+5. Edit and recount: Trim or expand your writing in the box and watch the numbers change until you reach your target.
+
+Frequently asked questions:
+Q: Does it count Bangla characters correctly?
+A: Yes. Bangla letters and conjuncts are counted by Unicode characters, and the Bangla-only count is shown separately.
+
+Q: How is reading time calculated?
+A: It assumes about 200 words per minute, a typical silent reading speed.
+
+Q: How are Bangla words counted?
+A: Bangla words are counted by the spaces between them. Each group of letters separated by a space, tab or line break is one word. The tool ignores extra spaces, so double spacing does not inflate the count, and punctuation attached to a word does not make a new word.
+
+Q: Why is my Bangla character count higher than the letters I see?
+A: Software counts Unicode code points, not visible letters. A conjunct like ক্ষ uses three code points and a vowel sign counts separately. So the character count is usually higher than the number of shapes on screen. That is normal and matches how most platforms count.
+
+Q: Does the counter work for English and mixed text?
+A: Yes. English words are split on spaces just like Bangla words, so mixed text is counted in one pass. The Bangla-only character count shows how many characters come from the Bengali block, which helps when a text contains both scripts.
+
+Q: What is the Bangla SMS character limit?
+A: Bangla SMS uses Unicode encoding, so a single message holds fewer characters than an English one, commonly about 70, and longer texts are split into parts. Limits depend on your operator and gateway, so check with your SMS provider before sending.
+
+Q: How accurate is the reading time?
+A: It is an estimate based on about 200 words per minute, a typical silent reading speed. Real time varies with the reader, the topic and how hard the text is. Use it as a rough guide for blog posts, not as an exact measure.
+
+Q: Can I count words in a Bijoy-typed document?
+A: Not reliably. Old Bijoy text is stored as English letters, so the counter would count those characters instead of Bangla words. Convert the text to Unicode with a Bijoy to Unicode converter first, then count.
+
+Q: Does the tool save my text?
+A: No. The counting runs in your browser, and your text is not uploaded to a server. When you close the page the text is gone, so copy anything you need before leaving or refreshing the page.
+
+Q: How many words is a good Bangla blog post?
+A: There is no fixed ideal length. Cover the topic fully for the reader, which often takes several hundred words, and avoid padding. Use the counter to check that each section is complete and to keep a consistent length across your posts.
+
+Q: Does a danda count as a character?
+A: Yes. The danda (।) is a Unicode character, so it adds one to the character count, and it also marks the end of a sentence in the sentence count. A space after it adds one more character with spaces.
+
+
+## VAT Calculator
+URL: https://prothomalo.tech/tools/vat-calculator/
+Category: Taka & Finance
+
+This free VAT calculator for Bangladesh adds VAT to a price or extracts the VAT hidden inside a VAT-inclusive price. The standard rate is 15%, and you can also choose 10%, 7.5%, 5% or a custom rate. It shows net price, VAT amount and total. Confirm the correct rate for your item with NBR.
+
+How to use:
+1. Enter the amount: Type the price in taka, either the amount before VAT or the total you were charged.
+2. Pick the VAT rate: Choose 15%, 10%, 7.5% or 5%, or enter your own rate if your product is different.
+3. Select included or excluded: Choose VAT excluded to add VAT, or VAT included to pull VAT out of a total.
+4. Read net, VAT and total: The result shows the price before VAT, the VAT amount and the final payable amount.
+5. Verify the rate with NBR: Check the rate applying to your item at nbr.gov.bd or with a VAT consultant before issuing invoices.
+
+Frequently asked questions:
+Q: What is the standard VAT rate in Bangladesh?
+A: The standard VAT rate is 15%. Some goods and services have reduced rates. Check NBR for your product.
+
+Q: How do I find VAT from a VAT-inclusive price?
+A: Divide the price by (1 + rate), then subtract. This tool does that when you pick 'VAT included'.
+
+Q: How do I calculate 15% VAT on a price?
+A: Multiply the price by 0.15 to get the VAT, then add it to the price. For example, 10,000 taka plus 15% VAT is 11,500 taka. Equivalent shortcut: multiply the price by 1.15. This applies only if the price does not already include VAT.
+
+Q: How do I find the price before VAT?
+A: Divide the VAT-inclusive total by 1.15 when the rate is 15%. A total of 2,300 taka gives a net price of 2,000 taka and VAT of 300 taka. Use 1 plus your rate as the divisor for other rates.
+
+Q: Why is VAT not simply 15% of the inclusive price?
+A: Because VAT was added to the net price, so the VAT portion is 15% of that smaller number. On a 2,300 taka total, 15% would be 345 taka, but the actual VAT is 300 taka. Dividing by 1.15 gives the correct split.
+
+Q: Is VAT charged on every product in Bangladesh?
+A: No. Many items are standard rated, but some carry reduced rates, some are exempt and some have extra supplementary duty. Because these lists change with budgets, check the current schedule on the NBR website or ask a VAT practitioner for your product.
+
+Q: What is the difference between VAT and supplementary duty?
+A: VAT is a general consumption tax, while supplementary duty (SD) is an extra levy on selected goods and services. In many cases VAT is then charged on the price including SD. The calculator covers VAT only, so add SD separately if your product has it.
+
+Q: What does Mushak mean?
+A: Mushak (মূসক) is the Bangla short form for Mulyo Songjojon Kor, meaning value added tax. The name is also used for the official VAT challans and forms issued and filed by registered businesses. A Mushak invoice shows the VAT charged on a sale.
+
+Q: Can I use this for a restaurant bill?
+A: Yes. Enter the bill total, choose VAT included, and set the rate shown on your bill. The tool shows how much of the total is VAT. Restaurants may apply different rates or service charges, so compare with the printed bill.
+
+Q: Can I claim back VAT I paid?
+A: Only registered VAT payers can adjust input VAT against output VAT, and only with valid documents. Ordinary consumers cannot claim it back. Rules for credit and refunds are set by NBR, so consult the official guidance or a professional.
+
+Q: Does this calculator file my VAT return?
+A: No. It is a quick arithmetic helper for pricing and checking invoices. Returns are filed through NBR's official channels using the rates and rules that apply to your business, so keep your records and follow official instructions.
+
+
+## Loan EMI Calculator
+URL: https://prothomalo.tech/tools/emi-calculator/
+Category: Taka & Finance
+
+This free EMI calculator estimates the monthly instalment, total interest and full repayment schedule for a loan in Bangladesh using the reducing balance method. Enter the loan amount, yearly interest rate and tenure. Bank fees and rounding can change the final figure, so confirm with your lender.
+
+How to use:
+1. Enter the loan amount: Type the amount you plan to borrow in taka, without any processing fee.
+2. Enter the yearly interest rate: Use the annual rate quoted by the bank. It will be converted to a monthly rate.
+3. Set the loan period: Choose the tenure in years or months. A longer tenure lowers the EMI but raises total interest.
+4. Read EMI and total interest: See the monthly instalment, total repayment and total interest at a glance.
+5. Study the schedule: Check how each instalment splits into principal and interest, and the outstanding balance after each month.
+
+Frequently asked questions:
+Q: Which method does it use?
+A: Reducing balance, which is how most Bangladeshi banks calculate EMI.
+
+Q: Why is my bank's figure slightly different?
+A: Banks may add processing fees, charge on different dates or round differently. Treat this as a close estimate.
+
+Q: How do I calculate EMI for a bank loan?
+A: Use the reducing balance formula EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), with r as the monthly rate and n as the number of months. Or enter the amount, rate and tenure in the calculator. A 10 lakh taka loan at 12% for 5 years gives about 22,244 taka a month.
+
+Q: What is the difference between flat rate and reducing balance?
+A: Flat rate charges interest on the original loan for the entire period, while reducing balance charges interest only on what is still owed. For the same quoted percentage, flat rate costs more. Ask your bank which method applies and request the effective annual rate to compare fairly.
+
+Q: Does a longer tenure save money?
+A: A longer tenure lowers each monthly instalment but increases total interest, because you owe money for more months. A shorter tenure raises the EMI but reduces total cost. Pick the shortest period your budget can safely handle.
+
+Q: Why does most of my early EMI go to interest?
+A: Interest is charged on the outstanding balance, which is highest at the start. So early instalments are mostly interest and principal repayment is small. Over time the balance shrinks, interest falls and principal takes a bigger share, even though the EMI itself stays fixed.
+
+Q: Does the calculator include processing fees?
+A: No. It models interest and principal only. Banks may charge processing fees, documentation or valuation charges, insurance and duty, which add to your real cost. Ask for a full fee schedule and add these costs to the calculator's total repayment figure.
+
+Q: Can I use this for a credit card instalment plan?
+A: You can estimate it if the issuer gives a yearly rate on a reducing balance. Many card plans show a flat monthly fee instead, which has a higher effective rate. Convert the fee to an annual percentage first, or ask the issuer for the exact formula.
+
+Q: What happens if I prepay part of my loan?
+A: Part prepayment reduces the outstanding balance, so future interest falls. Depending on the bank you may keep the EMI and finish earlier, or keep the tenure and lower the EMI. Banks may charge a fee, so read the terms before paying extra.
+
+Q: Will my EMI change if interest rates change?
+A: It may if your loan has a floating or reviewable rate. The bank can reset the rate and adjust either the EMI or the tenure. A fixed-rate loan keeps the same EMI for the agreed period. Check your loan agreement for the exact clause.
+
+Q: How can I check if I can afford an EMI?
+A: Add your planned EMI to your other monthly debt payments and compare the total with your stable monthly income, leaving room for living costs and emergencies. Lenders set their own limits, so use this only as a personal planning check and not as financial advice.
+
+
+## FDR & DPS Profit Calculator
+URL: https://prothomalo.tech/tools/fdr-dps-calculator/
+Category: Taka & Finance
+
+This free calculator estimates the maturity value of an FDR (fixed deposit) or a DPS (monthly deposit scheme) in Bangladesh, including tax deducted at source. Enter the amount, interest rate and period, and set the tax rate your bank applies. Results are estimates, because banks differ in compounding and charges.
+
+How to use:
+1. Choose FDR or DPS: Pick FDR for a one-time deposit or DPS for equal monthly deposits.
+2. Enter amount and rate: Type the deposit (or monthly instalment) and the yearly interest rate your bank offers.
+3. Set the period: Enter the duration in months or years exactly as stated on your deposit product.
+4. Set the tax percentage: Enter the source tax rate your bank applies to interest. Ask the bank if unsure.
+5. Read the maturity value: Review total deposited, gross interest, tax and the estimated amount you receive.
+
+Frequently asked questions:
+Q: How much tax is deducted from interest?
+A: Source tax is commonly 10% with a TIN and 15% without, but rules change. Check with your bank.
+
+Q: Is the result exact?
+A: It is an estimate. Banks differ in compounding, rounding and excise duty.
+
+Q: What is the difference between FDR and DPS?
+A: An FDR is a one-time lump-sum deposit for a fixed term, while a DPS needs a fixed amount deposited each month. FDR suits money you already have. DPS suits building savings gradually. Both pay interest, usually with tax deducted at source.
+
+Q: How do I calculate FDR interest?
+A: Multiply the deposit by the yearly rate and the years, then divide by 100 for simple interest. For example, 5,00,000 taka at 8% for one year earns 40,000 taka before tax. If your bank compounds interest, use the compound formula or the calculator.
+
+Q: How is DPS maturity calculated?
+A: Add all monthly deposits, then add interest earned on each deposit for the time it stayed in the scheme, and subtract tax. Banks often use their own compounding method, so the exact amount differs. Ask your bank for a maturity table for your instalment and period.
+
+Q: Is the interest on FDR taxed?
+A: Banks usually deduct tax at source from interest, and the rate can depend on rules and on whether you have a TIN. The rate changes by law, so confirm it with your bank or on the NBR website. This calculator lets you enter the exact percentage.
+
+Q: What is excise duty on bank accounts?
+A: Excise duty is a government charge on account balances above set thresholds, deducted yearly by the bank. Amounts and slabs are fixed by law and change from time to time. Check your bank for current rules, as this calculator does not include it.
+
+Q: Can I break an FDR before maturity?
+A: Usually yes, but banks often pay a lower rate or reduce interest for early encashment, and may require notice. Read your deposit terms before you invest. If you might need part of the money early, consider splitting it across several smaller FDRs.
+
+Q: What happens if I miss a DPS instalment?
+A: Many banks charge a small penalty per missed month, and several missed instalments may lead to account closure or reduced interest. Rules differ by bank, so check your agreement. Setting an automatic transfer from your salary account helps avoid missed payments.
+
+Q: Is quarterly compounding better than simple interest?
+A: Yes, at the same stated rate, compounding gives a slightly higher return because interest is added to the balance and earns interest itself. The gap grows with longer periods. Always compare effective returns using the same method across banks.
+
+Q: Why does my maturity amount differ from the calculator?
+A: Banks differ in compounding frequency, day count, rounding, tax and excise duty, and may change the rate on renewal. The calculator gives a planning estimate. For an exact figure, ask your bank for a deposit certificate or a maturity statement.
+
+
+## Zakat Calculator
+URL: https://prothomalo.tech/tools/zakat-calculator/
+Category: Taka & Finance
+
+This free zakat calculator adds up your cash, bank savings, gold, silver, business stock and receivables, subtracts debts due, and applies the 2.5% rate if your wealth reaches the nisab. You enter today's silver and gold prices to get the nisab in taka. Consult a scholar for your own situation.
+
+How to use:
+1. Enter today's silver and gold prices: Type the current price per gram from a reliable local source so the nisab in taka is correct.
+2. Add your zakatable assets: Enter cash, bank balances, gold, silver, business stock, investments and receivables.
+3. Enter debts that are due: Add short-term debts and bills you must pay now. They are deducted from your total.
+4. Compare with the nisab: The tool checks whether your net wealth reaches the nisab you chose.
+5. Read the zakat amount: If you are above the nisab, the result shows 2.5% of your net zakatable wealth.
+
+Frequently asked questions:
+Q: What is the nisab?
+A: This tool uses the silver nisab of 612.36 g, a common lower threshold. Some scholars use the gold nisab of 87.48 g. Ask a trusted scholar if unsure.
+
+Q: What rate is used?
+A: Zakat is 2.5% of eligible wealth held for a full lunar year.
+
+Q: How much is zakat on savings?
+A: Zakat on savings is 2.5% of your net wealth once it reaches the nisab and has been held for a lunar year. For example, 4,20,000 taka of net wealth gives 10,500 taka. Use the calculator to include all your assets and deduct debts due.
+
+Q: What is the nisab for zakat in taka?
+A: The nisab in taka depends on today's metal price. Multiply 612.36 grams by the silver price per gram, or 87.48 grams by the gold price per gram. The figure changes daily, so this page does not state a fixed amount. Use the calculator with a current price.
+
+Q: Should I use the silver or gold nisab?
+A: Both are accepted by different scholars. The silver nisab is lower, so more people owe zakat, and many follow it to be safe for the poor. Others use gold. Choose one with the advice of a trusted scholar and apply it consistently.
+
+Q: Is zakat due on gold jewellery I wear?
+A: Scholars differ. Many include gold and silver jewellery in zakatable wealth regardless of use, while some schools exempt jewellery worn regularly. The tool treats gold and silver as zakatable, so ask a qualified scholar about your situation if you follow a different view.
+
+Q: Do I pay zakat on a bank FDR or DPS?
+A: Generally yes, the money you hold in a deposit is part of your wealth, so include the amount you own on your zakat date. Include accrued profit you control. Some scholars have specific views on interest, so seek guidance from a qualified scholar.
+
+Q: Is zakat due on a provident fund?
+A: Opinions differ on whether to pay yearly or only when you receive it. Some scholars say zakat is due once the money is accessible, others on the accumulated balance. Ask a scholar you trust, and decide before entering the amount in the calculator.
+
+Q: Do I deduct loans before calculating zakat?
+A: Generally debts that are due now can be deducted from zakatable assets. Long-term loans such as a home loan are treated differently, with many scholars allowing only the instalments due within the year. Ask a scholar how to treat large loans.
+
+Q: When should I pay zakat?
+A: Zakat is due once your wealth has stayed above the nisab for a full lunar year. Many people choose a fixed date, often in Ramadan, to pay yearly. Paying promptly after it becomes due is recommended, so avoid unnecessary delay.
+
+Q: Who can receive zakat?
+A: The Quran names eight categories of recipients, including the poor, the needy, those in debt and wayfarers. Zakat should be given to eligible people or reliable institutions. You cannot give it to your own dependents such as spouse, parents or children, so check with a scholar.
+
+Q: Is this calculator a religious ruling?
+A: No. It is an arithmetic helper that applies the common 2.5% rate to the values you enter. Zakat rulings can vary by scholar and school, so use the result as an estimate and consult a qualified scholar for your specific assets.
+
+
+## Income Tax Calculator
+URL: https://prothomalo.tech/tools/income-tax-calculator/
+Category: Taka & Finance
+
+This free income tax calculator for Bangladesh estimates your yearly individual income tax by applying progressive slabs to your taxable income. Enter income, choose taxpayer type and area, and see tax slab by slab. Slabs change with each Finance Act, so confirm the current rates and your rebate with NBR before filing.
+
+How to use:
+1. Work out your yearly taxable income: Take your total yearly income from salary, rent, business or other sources and subtract the exempt portions allowed by law. Enter the result, not your gross pay.
+2. Choose your taxpayer type: Select the category that applies to you, because the tax-free threshold can differ by category.
+3. Select your area: Pick the area where you live, since the minimum tax can depend on location.
+4. Read the slab-wise breakdown: The result lists how much of your income falls in each band and the tax on it, then the total.
+5. Compare with the minimum tax: If the computed tax is below the minimum for your area, the minimum may apply. Confirm this with NBR.
+6. Subtract rebate separately: The tool does not include investment rebate, so estimate your rebate and deduct it yourself to reach a net figure.
+
+Frequently asked questions:
+Q: Are these the latest slabs?
+A: Slabs change with each Finance Act. Check NBR before you file. The date shown on the tool tells you which year's slabs it uses.
+
+Q: Does it include tax rebate?
+A: No. Investment rebate and other credits are not included, so your final tax may be lower.
+
+Q: What is the difference between taxable income and gross income?
+A: Gross income is everything you earn before any adjustment. Taxable income is what remains after exempt amounts and allowed deductions under the law. Slabs apply to taxable income, so enter that figure. If unsure which parts of your salary are exempt, check the current Finance Act or ask a tax professional.
+
+Q: Does progressive tax mean all my income is taxed at the highest rate?
+A: No. Only the portion of income inside each slab is taxed at that slab's rate. Earlier portions stay at their lower rates, including the zero-rate portion. This is why your effective tax rate is lower than the highest slab rate you reach.
+
+Q: Who needs to file an income tax return in Bangladesh?
+A: Filing rules depend on income level and certain conditions set by law, and they can change. Some people must file even with low income, for example in specific circumstances. Check the current requirement on the NBR website instead of relying on an old rule.
+
+Q: What is a TIN and how is it related to tax?
+A: TIN stands for Taxpayer Identification Number. It identifies you with NBR and is used when you file a return and in various official processes. Having a TIN does not by itself mean you owe tax. Apply or verify through the official NBR portal.
+
+Q: What is minimum tax and when does it apply?
+A: Minimum tax is a floor that can apply to certain taxpayers even if the slab calculation gives a smaller amount. The amount can depend on the area where you live. Values are set by law and change, so confirm the current figure with NBR.
+
+Q: What is investment rebate in simple terms?
+A: Investment rebate is a credit that can reduce your payable tax when you invest in approved instruments. It is calculated by a formula in the law and has an upper limit. This tool does not apply it, so work it out separately or ask a tax adviser.
+
+Q: Can I use this tool for company tax?
+A: No. This calculator is for individual taxpayers using slabs. Companies and other entities follow different rules and rates. Use official NBR guidance or a professional for corporate tax.
+
+Q: Is tax deducted from my salary already counted?
+A: The calculator shows total estimated tax on your yearly income. Tax already deducted at source by your employer is not subtracted automatically. Take the total estimate, then subtract what was already paid or deducted when you prepare your return.
+
+Q: Why does my estimate differ from my return software result?
+A: Differences usually come from rebate, exempt items, source-deducted tax or a different slab year. This tool is a simple slab estimate. For the exact payable amount, use the official e-return system and supporting documents.
+
+Q: How often do the slabs change?
+A: Slabs and thresholds can be revised in the national budget and Finance Act each year. Always check the year shown by the tool and verify against the latest NBR notice before you rely on any number.
+
+
+## Cash Out Charge Calculator
+URL: https://prothomalo.tech/tools/mobile-banking-cash-out-calculator/
+Category: Taka & Finance
+
+This calculator estimates the cash out charge for bKash, Nagad and Rocket from the amount you enter. Charges are a percentage of the amount, often counted per 1,000 taka, and vary by provider and channel such as agent, ATM or app. You can edit each rate, and should confirm the live charge in your provider's app.
+
+How to use:
+1. Enter the cash out amount: Type the amount you want to withdraw in taka.
+2. Review the rate for each provider: The tool shows a rate per provider. Check it matches what your provider currently states.
+3. Edit a rate if it has changed: If your provider updated its charge or you use a different channel, type your own rate.
+4. Read the charge and total: See the fee for each provider and the total amount that leaves your wallet.
+5. Compare providers: Use the side-by-side view to see which option costs less for your amount.
+6. Confirm in the app: Before confirming the real transaction, check the charge displayed by the provider.
+
+Frequently asked questions:
+Q: Why can the charge differ?
+A: Charges depend on the channel (agent, ATM, app) and can change. Always confirm in the provider's app.
+
+Q: Is the send money charge included?
+A: No. This tool covers cash out only.
+
+Q: How do I calculate the cash out charge per 1,000 taka?
+A: Divide your amount by 1,000, then multiply by the provider's per-thousand rate. For example, with a rate of 15 per thousand, 4,000 taka gives 4 times 15, which is 60 taka. The rate in this example is assumed. Check your provider for the real figure.
+
+Q: Is the cash out fee deducted from the amount or added to it?
+A: Usually the fee is charged on top, so your wallet balance falls by the amount plus the fee. The confirmation screen shows the exact total. If your balance is too low to cover both, the transaction may be declined.
+
+Q: Why is the ATM charge different from the agent charge?
+A: Different channels involve different partners and costs, so providers may set different rates. The channel, the bank involved and the account type can all affect the fee. Check the rate for the channel you plan to use.
+
+Q: Which is cheaper, bKash, Nagad or Rocket?
+A: It depends on the current rates, channel and any offers, which change over time. Enter the same amount in the calculator with up-to-date rates to compare. Do not rely on an old comparison, and confirm in each provider's app.
+
+Q: Can I reduce cash out charges?
+A: You may reduce cost by picking the lower-rate channel, checking official offers, and avoiding unnecessary small withdrawals. Where your wallet allows paying directly for goods or bills, using the wallet instead of cash can avoid the cash out fee.
+
+Q: Does the calculator include government tax or excise duty?
+A: The tool applies the rate you enter. Whether any duty is already built into a provider's quoted rate is something the provider states. If you see a different final charge in the app, trust the app and adjust the rate here.
+
+Q: Is there a limit on how much I can cash out?
+A: Providers and regulators set per-transaction, daily and monthly limits that depend on account type and verification level. These limits change. Check your provider's current limits in its app or on its official website.
+
+Q: What if the charge I paid was higher than the calculator shows?
+A: First check whether you used a different channel or an updated rate. Compare with the fee on your transaction message. If the charge looks wrong, contact the provider's customer care using its official number.
+
+Q: Does this tool work for send money or payment?
+A: No. It covers cash out only. Send money, payment, add money and bill payment can have different or zero charges. Check each service in the provider's official charge list.
+
+Q: How do I find the official charge list?
+A: Open the provider's app or visit its official website and look for the charges or tariff section. The central bank also publishes guidance for mobile financial services. Use these official sources for the current rates.
+
+
+## Salary, Overtime & PF Calculator
+URL: https://prothomalo.tech/tools/salary-overtime-pf-calculator/
+Category: Taka & Finance
+
+This calculator finds your hourly overtime rate and monthly overtime pay, and estimates provident fund growth. Following the Bangladesh Labour Act method used by the tool, hourly rate is monthly basic divided by 208 and overtime is paid at twice that rate. PF results are estimates, so check your contract or company policy.
+
+How to use:
+1. Enter your monthly basic salary: Use the basic wage only, not gross salary, because the overtime formula is based on basic.
+2. Enter overtime hours: Type the total overtime hours worked in the month.
+3. Read the hourly and total overtime: The tool shows your hourly rate, the overtime rate and the month's overtime pay.
+4. Set PF contribution percent: For the provident fund section, enter the percent of basic that goes into the fund each month.
+5. Add years and yearly interest: Enter how many years you will contribute and the expected yearly interest rate.
+6. Review the estimated balance: Compare the estimated balance with your total contributions to see the interest earned.
+
+Frequently asked questions:
+Q: How is overtime calculated?
+A: Hourly rate is monthly basic divided by 208, and overtime is paid at twice that rate. Check your contract or company policy.
+
+Q: Is the PF result exact?
+A: No. It is an estimate that assumes steady salary and monthly compounding.
+
+Q: Why is monthly basic divided by 208 for the hourly rate?
+A: The tool follows the Bangladesh Labour Act method, where monthly basic wages are converted to an hourly rate using 208 working hours. Overtime is then paid at twice that rate. Confirm with your employer or the law if your workplace uses a different basis.
+
+Q: Is overtime calculated on gross salary or basic salary?
+A: This tool uses basic salary. Using gross would give a higher hourly figure than the stated method. Check your contract or the Labour Act for what counts as wages in your case, and ask HR if your payslip shows a different base.
+
+Q: How many overtime hours can I work?
+A: The law sets limits on daily and weekly working hours including overtime, and rules can have conditions. This tool does not check limits. Refer to the Bangladesh Labour Act or your labour office for the exact permitted hours.
+
+Q: What is the difference between provident fund and gratuity?
+A: Provident fund is a savings pool built from regular monthly contributions plus interest. Gratuity is a lump sum paid by the employer based on length of service, usually at the end of employment. They are separate benefits with separate rules.
+
+Q: How is interest added to a provident fund?
+A: Funds vary. Some credit interest monthly and others yearly. This tool assumes monthly compounding as a simple estimate. Your actual statement may show a different method, so use the figure as a planning guide only.
+
+Q: Does the PF estimate include employer contribution?
+A: Only what you put into the contribution percent. If your employer matches your deposit, you can raise the percent to represent the combined amount, or run the tool twice and add the results. Check your PF rules for exact terms.
+
+Q: Is PF money taxable?
+A: Tax treatment of provident fund contributions, interest and withdrawals depends on whether the fund is recognised and on current tax law. This tool does not calculate tax. Check with NBR or a tax professional.
+
+Q: Can I use the tool to check my payslip?
+A: Yes, as a cross-check. Enter your basic and overtime hours and compare the overtime line. Small differences can come from rounding or a different working-hour basis. If the gap is large, ask your payroll team to explain.
+
+Q: What if my salary changes during the PF years?
+A: The tool assumes a steady salary. If your pay rises, your real contributions and balance will be higher. You can run the tool in stages, one period at a time, and add the results as a rough approximation.
+
+Q: Does the tool calculate holiday or night shift pay?
+A: No. It covers standard overtime at double the basic hourly rate and a simple PF estimate. Other allowances, holiday pay and shift rules depend on law and your contract, so check those separately.
+
+
+## Land Unit Converter
+URL: https://prothomalo.tech/tools/land-converter/
+Category: Land & Property
+
+This land converter changes area between katha, bigha, decimal (shotok), ojut, acre, hectare, square feet, square yard and square meter. Fixed links: 1 acre is 100 decimal or 43,560 square feet, and 1 decimal is 435.6 square feet. Katha size varies by region, so set the katha value used in your deed.
+
+How to use:
+1. Enter the land area: Type the number you want to convert.
+2. Choose the unit: Select katha, bigha, decimal, ojut, acre, hectare, square feet, square yard or square meter.
+3. Set your katha size: If your area does not use 720 square feet per katha, change the value.
+4. Read all conversions: The tool lists the same area in every other unit.
+5. Check against your deed: Compare the results with the area written in your deed or khatian.
+6. Verify with a surveyor: For any purchase or dispute, have the land measured and recorded officially.
+
+Frequently asked questions:
+Q: How many square feet in one katha?
+A: The common Dhaka value is 720 sq ft, but it varies by region. Set the size used in your deed.
+
+Q: What is a bigha?
+A: Here, 1 bigha is 20 katha. Some regions use other values, so check your local record.
+
+Q: How many square feet are in one decimal of land?
+A: One decimal, also called shotok, is 435.6 square feet. This follows from one acre being 43,560 square feet and 100 decimal. This relation is fixed, so you can rely on it when converting between decimal and square feet.
+
+Q: How many decimal are in one acre?
+A: One acre equals 100 decimal. Since an acre is 43,560 square feet, each decimal is 435.6 square feet. If you have a land area in acres, multiply by 100 to find the decimal.
+
+Q: Why does the katha size differ between places?
+A: Katha is a traditional unit and its size has varied across regions and over time. The common value in Dhaka is 720 square feet, but other areas use other values. Check your deed and set the value in the tool.
+
+Q: How many katha are in one bigha?
+A: In this tool, one bigha is 20 katha. Some regions use a different relation or a different bigha size, so confirm with your local land record. You can use the tool for estimates, but rely on the document for legal matters.
+
+Q: How do I convert katha to decimal?
+A: Multiply the katha by the katha size in square feet, then divide by 435.6. With a katha of 720 square feet, 5 katha is 3,600 square feet, which is about 8.26 decimal. The tool does this automatically.
+
+Q: What is an ojut?
+A: Ojut is a traditional unit used in some places for small areas, often in connection with the decimal. This tool includes it as a convenience, but you should check the definition in your own records because local usage can differ.
+
+Q: How do I convert square meters to katha?
+A: First convert square meters to square feet by multiplying by about 10.764, then divide by the katha size. The tool does this for you. Use the katha size from your area for the most accurate result.
+
+Q: Is the area in my deed the same as the area on the ground?
+A: Not always. Deeds, records and actual measurement can differ because of old survey methods or boundary changes. Have a surveyor measure the land and compare with the record before buying.
+
+Q: Can I use this for a flat or apartment?
+A: Flats are usually quoted in square feet. You can convert a plot or share of land into square feet here, but the built-up area and land share of a flat are different things, so ask the developer for both.
+
+Q: Which unit should I use to compare prices?
+A: Square feet is a good common base. Convert each plot to square feet and divide the price by that number. This avoids confusion from different local units and makes comparison straightforward.
+
+
+## English, Bangla & Hijri Date Converter
+URL: https://prothomalo.tech/tools/date-converter/
+Category: Date & Calendar
+
+This free date converter shows any English (Gregorian) date as a Bangla (Bongabdo) date and as a calculated Hijri date, and it can also turn a Bangla date back into the English date. It follows the revised Bangladesh calendar, where the Bangla year begins on 14 April. Hijri dates are calculated, so they can differ by a day from the local moon sighting.
+
+How to use:
+1. Choose a mode: Select English to Bangla and Hijri if you have an English date, or Bangla to English if you have a Bangla date such as 1 Boishakh 1433.
+2. Enter the date: In the first mode, pick the date from the date field. In the second mode, type the Bangla year, choose the month and type the day number.
+3. Read the three dates: The result shows the weekday, the English date, the Bangla date in Bangla and English spelling, and the calculated Hijri date.
+4. Check the day limit: If you type a day that does not exist, such as 32 Boishakh, the tool asks for a valid day. Boishakh to Bhadro allow 31 days, and the later months allow 30 or, for Falgun in a leap year, 31.
+5. Verify important dates: For a legal paper, certificate or religious event, compare the result with the official source, since institutions may apply their own rule.
+
+Frequently asked questions:
+Q: Which Bangla calendar is used?
+A: The revised Bangladesh calendar, where the new year starts on 14 April.
+
+Q: Why can the Hijri date differ?
+A: Hijri dates follow moon sighting and can differ by a day between countries. Bangladesh may be one day behind Saudi-based calculations.
+
+Q: Which Bangla calendar does this converter use?
+A: It uses the revised Bangladesh calendar, where the new year starts on 14 April. The first five months have 31 days, the next months have 30, and Falgun gets an extra day in a leap year. Older traditional calendars used elsewhere may give different dates.
+
+Q: How do I find the Bangla year from an English year?
+A: From 14 April onward, subtract 593 from the English year. Before 14 April, subtract 594. So 20 June 2026 falls in Bangla year 1433, while 10 February 2026 falls in 1432. The change happens exactly on 1 Boishakh.
+
+Q: Why can the Hijri date be different from my local date?
+A: Hijri months begin with moon sighting, and sighting varies by country and weather. This tool shows a calculated date. Bangladesh can be one day behind the Saudi-based calculation, so use the official announcement for Ramadan and Eid.
+
+Q: What is the Bangla date on 14 April 2026?
+A: It is 1 Boishakh 1433, a Tuesday, which is Pohela Boishakh. The day before, 13 April 2026, is 30 Choitro 1432. The converter shows the same result when you enter either date, along with the weekday.
+
+Q: Can I convert a Bangla date into an English date?
+A: Yes. Switch to the Bangla to English mode, enter the year, choose the month and type the day. For example, 1 Boishakh 1433 gives 14 April 2026. If the day is not valid for that month, the tool asks you to correct it.
+
+Q: Is the converted date acceptable for official documents?
+A: Treat it as a helpful guide, not as an official record. Offices and boards may follow their own gazette or form instructions. For birth certificates, court papers or certificates, confirm the date with the issuing authority.
+
+Q: Why does the same day have different Bangla dates in India?
+A: West Bengal and India use traditional astronomical calendars, while Bangladesh adopted a revised calendar with fixed month lengths. The two systems can differ by a day or more on some dates, and their new years are not always the same day.
+
+Q: Does it work for old dates like the year 1971?
+A: Yes, it applies the same rule to any date you pick, so 16 December 1971 and others can be converted. For very old or historical dates, remember that the rule is applied backward and records of that time may use another system.
+
+Q: Does the converter need an internet connection?
+A: The page must load once, after which the calculation runs in your browser. Nothing you enter is sent to a server. The Hijri part depends on your browser support for the Islamic calendar, which modern browsers provide.
+
+
+## Age Calculator
+URL: https://prothomalo.tech/tools/age-calculator/
+Category: Date & Calendar
+
+This free age calculator finds your exact age in years, months and days from a date of birth, and also shows total days, total weeks and the days left until your next birthday. You can change the as-of date to check age on a job circular cut-off, and you can show the result in Bangla digits.
+
+How to use:
+1. Enter the date of birth: Pick the date from the date field. You can type it or use the calendar picker on your phone or computer.
+2. Set the as-of date: Leave it as today for current age. For a job or exam, change it to the cut-off date stated in the circular.
+3. Choose the digit style: Select English digits for forms and spreadsheets, or Bangla digits for a Bangla letter or notice.
+4. Read the result: You will see the exact age in years, months and days, plus total days, total weeks and days to the next birthday.
+5. Compare with the limit: Check your age against the maximum or minimum in the circular. A single extra day can matter, so read the cut-off rule closely.
+
+Frequently asked questions:
+Q: Can I check age on a future date?
+A: Yes. Change the as-of date, for example to a job circular's cut-off date.
+
+Q: Does it handle leap years?
+A: Yes. It uses real calendar dates.
+
+Q: How do I calculate my exact age in years, months and days?
+A: Enter your date of birth and keep the as-of date as today. The tool subtracts the dates, borrows days from the previous month when needed and shows years, months and days. For a fixed deadline, change the as-of date to that deadline.
+
+Q: Can I check my age on a job circular cut-off date?
+A: Yes. Set the as-of date to the date written in the circular. The exact age on that day is what offices usually compare with the maximum age limit. Always read the circular too, because the counting rule can differ between recruiters.
+
+Q: Does the calculator handle leap years correctly?
+A: Yes. It uses real calendar dates, so 29 February and the varying month lengths are counted properly in the total days. For someone born on 29 February, the tool treats the birthday as 1 March in a non-leap year.
+
+Q: What does days to next birthday mean?
+A: It is the number of days from the as-of date to the next occurrence of your birth day and month. If the as-of date is your birthday, the result is zero. For a birth date of 15 August and an as-of date of 14 April 2026, it is 123 days.
+
+Q: Can I see the age in Bangla digits?
+A: Yes. Use the digits option and choose Bangla. The years, months, days and totals will appear in Bangla numerals such as ২৫ বছর. This is useful for Bangla applications and notices. Switch back to English digits for forms and spreadsheets.
+
+Q: Why does the tool say the as-of date is before the date of birth?
+A: That message appears when the as-of date is earlier than the date of birth, which cannot give a valid age. Check that you did not swap the two fields or enter the wrong year, then correct the date.
+
+Q: Is the BCS age limit shown by this tool?
+A: No. The tool calculates exact age only. Age limits and quotas differ by circular and can change, so read the limit and the cut-off date in the official circular and compare your result with it.
+
+Q: Is my date of birth saved anywhere?
+A: No. The calculation happens in your browser and the dates are not sent to a server or stored by the tool. Closing the page clears the fields, and you can enter the dates again whenever you need.
+
+Q: Why do total months not appear as one number?
+A: The result shows years, months and days separately because forms usually ask for that format. To get total months, multiply the years by 12 and add the months. For 25 years and 7 months, that is 307 months.
+
+
+## Mobile Operator Detector
+URL: https://prothomalo.tech/tools/mobile-operator-detector/
+Category: Govt & Daily Life
+
+A Bangladeshi mobile number has 11 digits starting with 01, and the third digit shows the operator prefix: 013 and 017 Grameenphone, 014 and 019 Banglalink, 015 Teletalk, 016 and 018 Robi. The prefix shows the original operator only. If the number was ported, it may now be on another network.
+
+How to use:
+1. Type the number: Enter the mobile number in any common style, for example 01712345678, 1712345678 or +8801712345678.
+2. Let the format check run: The tool first confirms the number has the right length and begins with 01 once the country code is removed. Spaces and dashes are ignored.
+3. Read the prefix: The three digits after the optional +880 are matched to an operator, for example 017 to Grameenphone.
+4. Note the porting caveat: Treat the result as the original operator. If the person may have switched networks, confirm before you rely on it.
+5. Try other numbers: Clear the field and test another number. Nothing from earlier checks is kept.
+
+Frequently asked questions:
+Q: Does it work after number porting?
+A: Prefix shows the original operator. If the number was ported, it may now be on another network.
+
+Q: Which prefixes belong to whom?
+A: 013 and 017 Grameenphone, 014 and 019 Banglalink, 015 Teletalk, 016 and 018 Robi.
+
+Q: What does the 01 at the start mean?
+A: In Bangladesh every mobile number starts with 01 in local form. The digit after it is the operator prefix. In +880 form the 0 is dropped, so the number begins +8801 and then the prefix digit.
+
+Q: Can I type the number with +880?
+A: Yes. You can type +8801712345678, 8801712345678, 01712345678 or 1712345678. The tool removes spaces and dashes, converts to the local form and then checks the length and the prefix.
+
+Q: Why does the tool say the format is invalid?
+A: Usually the length is wrong, or the number does not start with 01 after the country code is removed. Check for a missing digit, an extra zero after +880 or letters typed by mistake.
+
+Q: Is 013 a valid prefix?
+A: Yes. This tool lists 013 under Grameenphone alongside 017. If your number begins with 013 and the format is correct, the tool shows Grameenphone as the original operator.
+
+Q: Does the tool know my balance or package?
+A: No. It only reads the prefix. It cannot see balance, package, owner, location or whether the SIM is active. For those, use the operator's own app or service.
+
+Q: Can I find the owner's name from the number?
+A: No. This page does not identify people and it does not look up any database. It only splits the number into its parts and reads the prefix.
+
+Q: What is the difference between 016 and 018?
+A: In this tool both prefixes belong to Robi. Having two prefixes for one operator is normal, and the extra prefix does not mean a different plan or a different type of service.
+
+Q: Is the number I type saved anywhere?
+A: No. The check runs in your browser, nothing is sent to a server by this page, and clearing the field removes it from the screen.
+
+Q: Will new prefixes be added?
+A: The tool follows the prefix list shown on this page. If the national numbering plan changes, the list here will be updated, so check the regulator's notices for the latest information.
+
+
+## NID Number Format Checker
+URL: https://prothomalo.tech/tools/nid-number-checker/
+Category: Govt & Daily Life
+
+This tool checks only the format of a Bangladesh NID number: 10 digits for the smart card number, 13 digits, or 17 digits for the older long number. It does not verify identity, contact the Election Commission or tell you who the number belongs to. Never share your NID publicly.
+
+How to use:
+1. Type the number: Enter the NID number without letters. Spaces and dashes are ignored, so you can paste it as printed.
+2. Let the digits be counted: The tool removes spaces, confirms that only digits remain and counts them.
+3. Read the format result: A count of 10, 13 or 17 digits is reported as a matching format. Any other length is reported as not matching a known format.
+4. Do not treat it as verification: A matching format only means the shape looks right. It does not mean the number is real or that it belongs to the person using it.
+5. Verify through the official service if needed: If a form or service needs the number verified, use the Election Commission's official service and follow its instructions.
+
+Frequently asked questions:
+Q: Does this verify my NID?
+A: No. It only checks length and basic pattern. For verification use the Election Commission service.
+
+Q: Is my number sent to a server?
+A: No. The check runs in your browser.
+
+Q: Can this tool tell me if an NID is real?
+A: No. It only counts digits. A number can have the right length and still not exist or belong to someone else. Real verification can only be done through the Election Commission's official services.
+
+Q: Why are there 10, 13 and 17 digit numbers?
+A: Different generations of the National ID used different formats. The smart card uses 10 digits, while older documents used 13 or 17 digits. Which one a form needs depends on the form.
+
+Q: Is the 17-digit number the same as the 10-digit number?
+A: They are related to the same person's record, but they are not the same string of digits. Use the length that the form asks for and do not try to guess a conversion.
+
+Q: Does the tool store the number I type?
+A: No. The check runs in your browser, nothing is sent to a server by this page and the number disappears when you clear the field or close the tab.
+
+Q: What if my number is rejected as the wrong length?
+A: Count the digits again and look for a missing, extra or swapped digit. Remove letters and punctuation. If the card itself shows another length, check the card or ask the issuing office.
+
+Q: Is it safe to type my real NID here?
+A: The page does not send it anywhere, but it is still safer to avoid typing sensitive numbers on shared computers. You can test with a sample number instead of your real one.
+
+Q: Can I find someone's details from their NID?
+A: No. This page does not look up any person or database and it must not be used to try to identify anyone. Looking up another person's data without a lawful reason is not appropriate.
+
+Q: Does a valid format mean I can open an account?
+A: No. Banks and services do their own checks with official systems. A correct format is only the first step and does not replace their verification.
+
+Q: Where do I verify or correct my NID?
+A: Use the Election Commission's official channels and offices. The Election Commission issues and manages the National ID, so follow the instructions published on its official website.
+
+
+## SSC & HSC GPA Calculator
+URL: https://prothomalo.tech/tools/ssc-hsc-gpa-calculator/
+Category: Education
+
+To calculate SSC or HSC GPA in Bangladesh, convert each subject grade to its point (A+ 5.00, A 4.00, A- 3.50, B 3.00, C 2.00, D 1.00, F 0.00), add the points of the main subjects, add the 4th subject points above 2.00, and divide by the number of main subjects. Any F in a main subject gives 0.00.
+
+How to use:
+1. Pick a grade for each subject: Choose the letter grade you received, or expect to receive, for every main subject. The calculator converts each one to its grade point.
+2. Add or remove subjects: Match the number of main subjects in your group and class. Science, business studies and humanities groups can have different subject counts.
+3. Mark one subject as 4th: Select the subject you chose as additional. Only its points above 2.00 are added, and a low grade there never reduces your total.
+4. Read the GPA: The tool adds the main-subject points and the 4th subject bonus, divides by the number of main subjects, and shows the result rounded to two decimals.
+5. Try other grades: Change one grade at a time to see how much a single subject moves your GPA. This helps when planning a retake or improvement.
+
+Frequently asked questions:
+Q: How is the 4th subject counted?
+A: Points above 2.00 are added to the total, and the total is divided by the number of main subjects.
+
+Q: What if I get F in a subject?
+A: A fail in any main subject gives a GPA of 0.00 under the standard rule.
+
+Q: What is the maximum GPA in SSC and HSC?
+A: The maximum GPA is 5.00. It needs A+ in every main subject. Even with a strong 4th subject bonus, the standard rule caps the final GPA at 5.00, so extra points cannot push the result above it.
+
+Q: How many subjects are counted in the GPA?
+A: The divisor is the number of main subjects in your group, which can differ between science, business studies and humanities. The 4th subject is not counted in the divisor. Check your registration or marksheet for the exact count before calculating.
+
+Q: Does a fail in the 4th subject make me fail?
+A: Under the usual rule, the 4th subject only adds bonus points, so a low grade there does not reduce the GPA. The tool treats it as adding zero. Always confirm special cases against your board's published rules.
+
+Q: Can I get GPA 5 with a B in some subject?
+A: Not by main subjects alone, because a B is 3.00 and drags the average below 5.00. A strong 4th subject adds bonus points, and the total is capped at 5.00, so a high 4th subject can sometimes compensate under the standard rule.
+
+Q: How is GPA different from CGPA?
+A: GPA here is the single Bangladesh board result out of 5.00 for SSC or HSC. CGPA is used in universities, on a 4.00 scale in most cases, and is weighted by course credits. The two scales should not be compared directly.
+
+Q: Should I enter marks or grades in the calculator?
+A: Enter grades. If you only have marks, convert each subject using the marks ranges in the table above or on your marksheet, then pick the matching letter grade. The calculator works from grade points, not raw marks.
+
+Q: Is this the official board result?
+A: No. It is a calculation aid that follows the standard grading rule. The official GPA is the one published by the education board and printed on your marksheet, and that always takes priority over any online calculator.
+
+Q: Why is my calculated GPA slightly different from my result?
+A: Common reasons are a different subject count, a wrong 4th subject selection, or rounding. Recheck that you entered the correct main subjects and that only one subject is marked as the 4th subject.
+
+Q: Does the same rule apply to HSC and SSC?
+A: Yes, the grade scale and the 4th subject rule are the same in principle for both. The subjects and the number of main subjects differ by level and group, so enter your own list of subjects.
+
+Q: Can I use this to estimate before results are published?
+A: Yes. Enter the grades you expect and see the projected GPA. Treat it as an estimate only, because actual grades depend on marks and the board's scoring.
+
+
+## CGPA Calculator
+URL: https://prothomalo.tech/tools/cgpa-calculator/
+Category: Education
+
+CGPA is your credit-weighted average grade point. Multiply each course's credits by its grade point, add all those products, then divide by the total credits attempted. Most Bangladeshi universities use a 4.00 scale, but retake and failed-course rules vary, so match your calculation to your own university's policy.
+
+How to use:
+1. List your courses: Add one row per course. Use the course list from your transcript or grade sheet so nothing is missed.
+2. Enter credits for each: Type the credit value of the course, such as 3 for a theory course or 1.5 for a lab. Decimals are fine.
+3. Enter the grade point: Use the grade point your university awarded, for example 3.75 or 4.00, not the letter grade or marks.
+4. Apply your retake policy: Remove rows for failed or replaced attempts if your university excludes them. Keep them if it counts every attempt.
+5. Read the CGPA: The tool shows total credits, total quality points and the final CGPA to two decimals.
+
+Frequently asked questions:
+Q: Which scale does it use?
+A: A 4.00 scale. Enter the grade point your university gives for each course.
+
+Q: Why does my university show a different value?
+A: Some universities exclude failed or retaken courses. Remove those rows to match.
+
+Q: What is a good CGPA in Bangladesh?
+A: It depends on the university, program and goal. Scholarships, honours lists and employers set their own cutoffs, often published in their circulars. Check the specific requirement instead of relying on a general number, and compare against the 4.00 scale only.
+
+Q: What is the difference between SGPA, TGPA and CGPA?
+A: SGPA or TGPA is the average for one semester or term, while CGPA is the running average across all terms. Both use the same credit-weighted formula. CGPA simply includes every course you have counted so far.
+
+Q: How do I calculate CGPA from semester GPAs?
+A: Multiply each semester GPA by that semester's total credits, add the results, and divide by the grand total credits. A plain average of semester GPAs is only correct when every semester had equal credits.
+
+Q: How does a retake change CGPA?
+A: It depends on your university. Some replace the old grade with the new one, some average the attempts, and some count both. Remove or keep rows in the calculator to match your policy, then compare with your transcript.
+
+Q: Are failed courses included in CGPA?
+A: Policies differ. Some universities include an F with 0.00 points in the credit total, which lowers CGPA, and others exclude failed attempts after a pass in the retake. Follow your university rule and edit the rows to match.
+
+Q: Can I convert CGPA to a percentage?
+A: There is no single official formula. Some employers or foreign universities publish their own conversion. Ask the institution that needs it, and use the method they specify rather than an unofficial multiplier.
+
+Q: Does the National University use the same formula?
+A: The credit-weighted idea is the same, but NU programs have their own grading tables and result rules for honours, degree and masters. Enter the grade points given on your NU result or marksheet.
+
+Q: Why is my CGPA different from the transcript?
+A: Usually the cause is retake handling, a missed course, a wrong credit value, or rounding. Compare your rows with the transcript line by line, and make sure you used grade points rather than letters.
+
+Q: What is the highest possible CGPA?
+A: On a 4.00 scale, the top is 4.00, which needs the highest grade point in every course. Some institutions use other scales, so check your own grading policy before comparing numbers.
+
+Q: Can I use decimals for credits?
+A: Yes. Many universities assign 1.5 credits to labs and 3 credits to theory courses. Enter the exact credit value from your course list, and the weighted total will be correct.
+
+
+## Bijoy ⇄ Unicode Converter
+URL: https://prothomalo.tech/tools/bijoy-unicode-converter/
+Category: Bangla Language
+
+A Bijoy to Unicode converter turns old ANSI Bangla text, which looks like English gibberish such as Avgvi, into real Unicode Bangla such as আমার, and can convert back. Paste the text, copy the result, then proofread rare conjuncts, because ANSI and Unicode store Bangla in very different ways.
+
+How to use:
+1. Choose the direction: Select Bijoy to Unicode if your text looks like English gibberish, or Unicode to Bijoy if you need legacy output.
+2. Paste your text: Copy the text from your Word file, email or Facebook post and paste it into the input box.
+3. Read the converted output: The result appears at once. For Bijoy input, check that words such as Avgvi now show as আমার.
+4. Proofread conjuncts and spelling: Scan for rare conjuncts, reph and ya-fola, and fix any letter that looks wrong.
+5. Copy and use anywhere: Paste the Unicode text into Facebook, a website or a document using any Unicode Bangla font.
+
+Frequently asked questions:
+Q: Why does my Bangla look like English letters?
+A: Old software used Bijoy fonts, which store Bangla as ordinary English characters. Without the font, you see strange letters. This tool converts them to Unicode.
+
+Q: Is the conversion perfect?
+A: Common letters, vowel signs, ya-fola, ra-fola and reph are handled. Some rare conjuncts may need a manual fix, so always proofread.
+
+Q: Is Bijoy the same as Unicode?
+A: No. Bijoy is a keyboard layout with ANSI fonts such as SutonnyMJ that draw Bangla shapes over English character codes. Unicode gives each Bangla letter its own universal code. Bijoy keyboard typing can produce Unicode if the software is set up for it, but Bijoy fonts alone are ANSI.
+
+Q: What is SutonnyMJ?
+A: SutonnyMJ is a very common Bijoy ANSI Bangla font. Text typed in it looks like proper Bangla only when the font is installed. Without it, the same text appears as English letters. Converting it to Unicode makes it readable on any device.
+
+Q: Why is Bijoy text not searchable on Google?
+A: Search engines index the stored characters, not the shapes a font draws. Bijoy text is stored as English letters, so Google sees Avgvi, not আমার. Converting to Unicode lets search, copy and screen readers work normally.
+
+Q: Can I convert a Bijoy Word file to Unicode?
+A: Yes. Select the text in Word, copy it, paste it into the converter and copy the Unicode result into a new document. Then change the font to a Unicode Bangla font. For very long files, work section by section to make proofreading easier.
+
+Q: Can I convert Unicode back to Bijoy?
+A: Yes. Choose the Unicode to Bijoy direction, paste your text and copy the result. Then apply a Bijoy font such as SutonnyMJ in your software, otherwise the text will look like English letters.
+
+Q: Why do some letters come out wrong?
+A: Bijoy has many special glyphs for conjuncts, and the same keys can mean different things in context. A converter covers common cases but can fail on rare ones. Fix those few words by hand, especially names and technical terms.
+
+Q: Does the tool upload my text?
+A: No. Conversion happens in your browser, so your text is not sent to a server. This is useful for private documents, though you should still avoid pasting highly sensitive material on shared computers.
+
+Q: Which Unicode fonts should I use for Bangla?
+A: Common choices include Nikosh, Kalpurush, SolaimanLipi and Noto Sans Bengali. Most modern phones and computers already include a Bangla font. If you see empty boxes, install one of these fonts or update your system.
+
+Q: Is the conversion the same as Avro to Unicode?
+A: No. Avro is a phonetic typing method that produces Unicode directly as you type. Bijoy conversion is different, because it translates stored ANSI characters into Unicode. If you want to type fresh Bangla, use a phonetic typing tool instead.
+
+
+## Phonetic Bangla Typing
+URL: https://prothomalo.tech/tools/phonetic-bangla-typing/
+Category: Bangla Language
+
+Phonetic Bangla typing lets you write Bangla with an English keyboard by typing words the way they sound. This free tool follows Avro Phonetic rules, so ami becomes আমি, capital T and D give ট and ড, and kkh gives ক্ষ. Type, then copy the Unicode Bangla anywhere.
+
+How to use:
+1. Click the typing box: Place your cursor in the box and switch your keyboard to English. No Bangla keyboard layout is needed.
+2. Type words as they sound: For example, type ami tomake bhalobashi. Bangla appears as you type, one word at a time.
+3. Use capitals for special letters: Type T, Th, D, Dh and N for ট, ঠ, ড, ঢ and ণ. Use R for ড়, and rr or rri as shown in the cheat sheet.
+4. Form conjuncts by typing together: Type consonants without a vowel between them, such as kkh for ক্ষ, to get the joined letter.
+5. Copy your Bangla text: Press the copy button and paste into any app. Check spellings once before sending.
+
+Frequently asked questions:
+Q: Is this the same as Avro?
+A: It follows the public Avro Phonetic rule set, including capital letters such as T, D and O and context rules for vowels. Avro itself has no live suggestion list here.
+
+Q: How do I type a conjunct like ক্ষ?
+A: Type the letters together, for example kkh gives ক্ষ and nd gives ন্দ. Reph is rr, so korrmo gives কর্ম.
+
+Q: Is phonetic typing the same as Avro Keyboard?
+A: It follows the public Avro Phonetic rules, so your habits carry over. Avro Keyboard is a software package you install, while this tool works in the browser with no setup. Some features of the installed software, such as its suggestion list, are not part of this page.
+
+Q: How do I type ড় and ঢ়?
+A: Type capital R for ড় and Rh for ঢ়. These are different from the retroflex stops ড and ঢ, which use capital D and Dh. Many beginners mix these up, so check the preview carefully.
+
+Q: How do I type য়?
+A: Type lowercase y for য়, as in the word for the letter in বাংলায়. The letter য itself is typed with z. If a word ending shows the wrong form, try y or z and compare the preview.
+
+Q: How do I type the hasanta?
+A: You can type a comma pair (,,) to insert a hasanta, which joins or suppresses a vowel between consonants. In most words you do not need it because typing consonants together forms the conjunct automatically.
+
+Q: Does this work on my phone?
+A: Yes. Open the page in your mobile browser, tap the box and type with the English keyboard. The Bangla text appears as you type. Capital letters need the shift key, so use it for T, D and N.
+
+Q: Is the typed text Unicode?
+A: Yes. The output is Unicode Bangla, so it can be pasted into Facebook, Gmail, Word, Google Docs and websites. Use a Unicode Bangla font to display it, which most devices already include.
+
+Q: How can I type Bangla numbers?
+A: Type English digits and convert them with the number converter, or type the digits and copy the text across. Digits in the typing box may stay as English digits depending on the tool settings.
+
+Q: Why is my spelling not matching the dictionary?
+A: Phonetic typing follows sound, and Bangla spelling does not always match the way a word sounds. For example, short and long vowels sound alike. If you need the exact spelling, check a dictionary and adjust the letters.
+
+Q: Is it better than Bijoy typing for beginners?
+A: Many beginners find phonetic typing easier because it needs no keyboard map. Bijoy users type faster once they memorise the layout, and it is common in offices. Both produce Bangla, and you can convert between them with a converter.
+
+
+## Banglish ⇄ Bangla Converter
+URL: https://prothomalo.tech/tools/banglish-to-bangla/
+Category: Bangla Language
+
+A Banglish to Bangla converter turns Bangla written in English letters, such as ami banglay gan gai, into Bangla script, and can romanize Bangla back into English letters. It uses Avro Phonetic rules, so results depend on how phonetically you spell, and you should proofread the output.
+
+How to use:
+1. Choose the direction: Select Banglish to Bangla if you have English-letter text, or Bangla to Banglish if you have Bangla script.
+2. Paste your text: Paste a sentence or a paragraph into the box. Keep one word per space as normal.
+3. Read the converted result: The output updates at once. Look for words that were spelled in a non-phonetic way.
+4. Adjust the spelling if needed: Change letters in the source, such as adding h or using a capital, and watch the output change.
+5. Copy the final text: Copy the result and paste it into your message, document or form.
+
+Frequently asked questions:
+Q: Why is my Banglish not exact?
+A: Banglish has no single spelling rule, so one sound can be written many ways. Try a more phonetic spelling if a word looks wrong.
+
+Q: Does it work offline?
+A: Yes, once the page has loaded, the conversion runs in your browser.
+
+Q: What is the difference between Banglish and Bangla?
+A: Bangla is the language, normally written in the Bangla script. Banglish is Bangla written using English letters, as in ami bhalo achi. The words are the same, but the script differs. Banglish is common in chats but is not an official writing system.
+
+Q: Is Banglish the same as translating to English?
+A: No. Translation changes the meaning into English words, while Banglish only changes the letters. ami bhalo achi is still Bangla, just in Latin letters. For real English meaning you need a translation tool or a human translator.
+
+Q: Why do different people spell Banglish differently?
+A: There is no single standard, so people choose spellings by habit. One word may appear as valobasha or bhalobasha. A converter needs a rule set, so this tool follows Avro Phonetic, and spelling closer to those rules gives better output.
+
+Q: Does it work for Bangla names?
+A: Yes, but names have many variants. Type the name phonetically and check the result. For documents such as a passport or certificate, use the exact spelling already on your official records rather than a generated one.
+
+Q: Can I convert Bangla text to Banglish?
+A: Yes. Switch to the Bangla to Banglish direction and paste your Bangla text. The output uses common English letter equivalents, which is handy for usernames, file names and readers who cannot read Bangla script.
+
+Q: Is the Bangla to Banglish output an official romanization?
+A: No. It is a practical, readable form and not a formal standard such as those used by libraries. Use it for convenience, and do not rely on it for legal, academic or government records that need a prescribed system.
+
+Q: How accurate is Banglish to Bangla conversion?
+A: It is accurate when your Banglish follows phonetic rules, and less accurate when spelling is casual or shortened. Words like r for আর or ki for কি may need a quick check. Always proofread important text.
+
+Q: Does the conversion add dictionary spelling?
+A: No. It converts sounds to letters and does not check a dictionary. If you type a word the way you pronounce it, the result matches that pronunciation, which might differ from the standard written form.
+
+Q: Is my text private?
+A: The conversion runs in your browser, so the text is not sent to a server. It also keeps working offline once the page has loaded. Avoid pasting sensitive text on shared computers.
+
+
+## Bangla Stylish Text Generator
+URL: https://prothomalo.tech/tools/bangla-stylish-text/
+Category: Bangla Language
+
+This free generator turns your Bangla or English text into decorative versions with frames, hearts, stars, brackets, underline and fancy English letter styles. Type your name or caption, press Copy next to the style you like and paste it into a Facebook bio, Instagram caption or chat. Frames and symbols work with Bangla, while fancy letter styles change English letters only.
+
+How to use:
+1. Type your text: Enter your name, bio line or caption in the text box. The box starts with a sample so you can see the styles at once.
+2. Scroll through the styles: Each style has its own card with a preview. Frames and symbols work for Bangla, and the styles marked English change only English letters.
+3. Copy the one you like: Press Copy on the card. The decorated text goes to your clipboard.
+4. Paste it where you need it: Paste into a Facebook bio, an Instagram caption, a chat, a status or a document.
+5. Check on a phone: Open your profile and look at the result on your own phone. Rare symbols can look different on older devices.
+
+Frequently asked questions:
+Q: Will these show on every phone?
+A: Most symbols do. A few rare ones may show as boxes on older phones.
+
+Q: Why do fancy letters not change Bangla?
+A: Unicode has fancy alphabets only for English letters, so Bangla letters stay normal inside those styles.
+
+Q: Why do the fancy letters not change my Bangla text?
+A: Unicode includes decorative alphabets only for English letters and digits. Bangla letters stay in their normal shape inside those styles. For Bangla text, use the frame and symbol styles, which add decoration around the text instead of changing the letters.
+
+Q: Will the styled text show on every phone?
+A: Most symbols show on modern Android and iPhone devices. A few rare symbols may appear as empty boxes on older phones or in some apps. Check your profile on your own phone and choose a simpler frame if a symbol does not display.
+
+Q: Is the generated text an image or real text?
+A: It is real Unicode text that you can copy, paste and edit. Because it is text, it works in bios, captions and chats that do not accept images. The look comes from special characters, not from a font installed on your device.
+
+Q: Can I use it for my Facebook name?
+A: You can paste it, but Facebook asks for the name you use in daily life and may reject or change decorative names. It is safer to use styled text in your bio, intro or posts and keep your account name plain.
+
+Q: Does the tool store what I type?
+A: No. The text is converted in your browser, and nothing is sent to a server or saved. When you close or refresh the page the text box returns to its sample, so copy what you need before you leave.
+
+Q: Why does underlined Bangla look uneven?
+A: Underline and strikethrough use combining marks that attach to each character. Bangla conjunct letters are built from several characters, so the line can look broken or uneven. For Bangla, a frame or bracket style usually gives a cleaner result.
+
+Q: Can screen readers read stylish text?
+A: Often not well. Fancy letters are different characters, so a screen reader may spell them oddly or skip them. Do not use styled text for important details, and keep the plain version available for people who rely on assistive tools.
+
+Q: Why will search not find my styled name?
+A: Search treats styled letters as different characters from normal ones, so a bold or script version of a word does not match the plain word. Keep names and keywords that people search for in plain text and decorate only around them.
+
+Q: Is there a limit on how long the text can be?
+A: The tool has no fixed limit, but apps do. Facebook and Instagram bios are short, and combining marks like underline add extra characters. If the app cuts your text, choose a style without combining marks or shorten the line.
+
+
+## Bangla Typing Speed Test
+URL: https://prothomalo.tech/tools/bangla-typing-test/
+Category: Bangla Language
+
+This free typing test measures your speed in words per minute and your accuracy in Bangla or English. Choose a language, type the sentence shown, and the 60-second timer starts with your first key. Speed is counted from correct characters, five characters to a word, and mistakes are marked in red as you type.
+
+How to use:
+1. Choose a language: Select Bangla or English. A passage appears above the typing box.
+2. Get your keyboard ready: For Bangla, switch to your Bangla layout, for example Bijoy or Avro, before you start.
+3. Start typing: Click the box and type the passage exactly as shown. The 60-second timer begins with your first key.
+4. Watch the colours: Green marks correct characters, and red with an underline marks mistakes. Try to keep your eyes on the passage.
+5. Read your result: At the end you get WPM, accuracy and character counts. Press New test to try another passage and compare.
+
+Frequently asked questions:
+Q: How is speed measured?
+A: Words per minute is correct characters divided by five, scaled to one minute.
+
+Q: Do I need a Bangla keyboard?
+A: Yes, for the Bangla test use a Bangla keyboard layout such as Bijoy or Avro on your device.
+
+Q: How is typing speed measured in this test?
+A: Words per minute is the number of correct characters divided by five, scaled to one minute. Five characters count as one word, which is the usual convention. A mistake does not add to your speed, so only the correct characters in the right position count.
+
+Q: Do I need a Bangla keyboard for the Bangla test?
+A: Yes. Switch to a Bangla layout such as Bijoy or Avro Phonetic on your computer, or use a Bangla keyboard on your phone, before you start. The test does not convert English keys to Bangla, so English letters will be marked wrong.
+
+Q: When does the timer start?
+A: The 60-second timer starts with your first key press, so you can get ready and read the passage without losing time. It stops when the minute ends or when you have typed the entire passage, whichever comes first.
+
+Q: What is a good typing speed in Bangla?
+A: There is no single official standard, because job tests set their own targets and Bangla typing is usually slower than English. Check the circular for the required speed, and aim to improve your own score steadily while keeping accuracy high.
+
+Q: Why is my accuracy low after one small mistake?
+A: The test compares each character with the one at the same position in the passage. If you skip or add a character, the next characters shift and may be counted wrong. Correct the mistake with backspace or restart with a fresh test.
+
+Q: Do conjunct letters count as one character?
+A: No. A Bangla conjunct such as ক্ষ or স্ত is stored as several Unicode characters, so it counts as more than one in the test. This is why Bangla passages with many conjuncts can feel harder and give slightly different counts than English.
+
+Q: Can I use the test on a phone?
+A: Yes, with a Bangla keyboard on the phone. A phone keyboard is slower than a computer keyboard, so scores are usually lower. For a job-test style practice, use a physical keyboard with the same layout that the test will use.
+
+Q: Does the test save my score?
+A: No. The result is shown on the screen and is not stored or sent anywhere. If you want to track progress, write down your WPM and accuracy after each session and compare them over a few weeks.
+
+Q: How can I increase my Bangla typing speed?
+A: Learn one layout, keep your eyes on the text, and practise a little every day. Slow down to fix mistakes first, because speed rises naturally once accuracy is steady. Practise conjunct letters and vowel signs separately.
+
+
+## Faraid (Islamic Inheritance) Calculator
+URL: https://prothomalo.tech/tools/faraid-calculator/
+Category: Taka & Finance
+
+This faraid calculator estimates Islamic inheritance shares after debts, funeral cost and wasiyyah. It covers a spouse, sons, daughters, father, mother and full brothers and sisters, applying fixed shares, residue, awl and radd. It is a calculation aid, not a fatwa, so consult a qualified scholar before dividing property.
+
+How to use:
+1. Enter the estate value: Type the total value of the property, cash and assets left by the deceased.
+2. Add debts and funeral costs: Enter outstanding debts and funeral expenses so they are deducted first.
+3. Enter any wasiyyah: If a valid bequest exists, enter its amount. The tool uses the remainder after it.
+4. Select the surviving heirs: Enter the number of husband or wife, sons, daughters, father, mother, brothers and sisters.
+5. Read the shares: See each heir's fraction and the amount in taka.
+6. Verify with a scholar: Share the result with a qualified scholar or legal adviser before dividing any property.
+
+Frequently asked questions:
+Q: Which cases are covered?
+A: Spouse, sons, daughters, father, mother and full brothers and sisters. Grandparents, grandchildren and other relatives are not covered.
+
+Q: Is this a fatwa?
+A: No. It is a calculation aid based on a standard method. Ask a qualified scholar before you divide property.
+
+Q: What is the order of steps in dividing an estate in Islam?
+A: Funeral expenses come first, then debts, then a valid wasiyyah up to its limit, and finally the remaining estate is divided among heirs. This calculator follows that order. For your family situation, confirm the order and amounts with a qualified scholar.
+
+Q: Why does a son get twice the share of a daughter?
+A: When sons and daughters inherit together as residuary heirs, the rule is that a son receives twice a daughter's portion. The calculator applies this to the residue. Scholars explain the reasoning in terms of financial duties. Ask a scholar for a full explanation.
+
+Q: What does awl mean in faraid?
+A: Awl happens when the fixed shares of the heirs add up to more than the whole estate. To make the division work, every fixed share is reduced in proportion. The calculator handles awl for the cases it supports. Complex cases should be verified.
+
+Q: What does radd mean in faraid?
+A: Radd applies when fixed shares add up to less than the whole estate and no residuary heir is present. The surplus is returned to the eligible heirs in proportion to their shares. The spouse is treated differently in many opinions, so confirm with a scholar.
+
+Q: How much can I give as wasiyyah?
+A: The general rule is up to one third of the estate remaining after debts and funeral costs, and not for someone who is already an heir unless the other heirs agree. Details vary in practice, so ask a scholar before writing a wasiyyah.
+
+Q: Does faraid apply to non-Muslims in Bangladesh?
+A: Faraid is an Islamic system for Muslims. Other communities in Bangladesh follow their own personal laws. This tool is only for faraid calculations and should not be used for other personal laws.
+
+Q: What if the deceased had both a wife and a mother and children?
+A: Different heirs receive fixed fractions depending on who else is alive, such as children. Enter all the surviving heirs in the tool and it will compute the shares. For multiple wives or unusual combinations, check with a scholar.
+
+Q: Are brothers and sisters always heirs?
+A: Not always. Their share can depend on whether higher-priority heirs, such as a father or sons, are present. The tool applies standard rules for the cases it supports. If the result looks surprising, ask a scholar to review.
+
+Q: Does the tool cover grandchildren or grandparents?
+A: No. It covers a spouse, sons, daughters, father, mother and full brothers and sisters. Other relatives need individual analysis, so do not use this calculator for those cases.
+
+Q: Can I use the result for a court case or land mutation?
+A: It is a calculation aid and has no legal standing. For court cases, succession certificates or land mutation, consult a lawyer and refer to the official documents and rules.
+
+
+## Gold Vori, Ana, Roti Converter
+URL: https://prothomalo.tech/tools/gold-vori-converter/
+Category: Taka & Finance
+
+One vori (bhori) of gold equals 11.664 grams, 16 ana, 96 roti or 960 point. This converter turns any of vori, ana, roti, point, gram, tola and ounce into the others, and can add your price per vori and making charge to estimate a total. Use today's local price from your jeweller.
+
+How to use:
+1. Choose your starting unit: Pick vori, ana, roti, point, gram, tola or ounce.
+2. Enter the weight: Type the weight you have, for example 2.5 vori or 30 grams.
+3. Read all converted units: The results show the same weight in every other unit.
+4. Type today's price per vori: If you want a cost estimate, enter the current price per vori from your jeweller.
+5. Add the making charge percent: Enter the making charge percentage shown on your quotation.
+6. Check the final total: Compare the tool's total with the invoice, and ask about any difference.
+
+Frequently asked questions:
+Q: How many grams is one vori?
+A: One vori is 11.664 grams in Bangladesh.
+
+Q: How many ana and roti in a vori?
+A: One vori has 16 ana. One ana has 6 roti. One roti has 10 point.
+
+Q: How do I convert 5 grams of gold into vori?
+A: Divide the grams by 11.664. Five grams is about 0.4287 vori, which is roughly 6 ana 5 roti and a few point. The tool breaks the result into vori, ana, roti and point so you can compare it with what a jeweller says.
+
+Q: How many grams is one ana of gold?
+A: One ana is one sixteenth of a vori, so 11.664 divided by 16, which is 0.729 grams. One roti is 0.1215 grams. These relations are fixed, so you can check any conversion with simple division.
+
+Q: Is vori the same as tola?
+A: No. They are different traditional units. The tola is commonly taken as about 11.66 grams in South Asia, which is very close to a vori, but they are not identical in every use. Use this tool's tola figure and confirm with your jeweller.
+
+Q: How is the price of gold jewellery calculated?
+A: Roughly, it is the gold weight times the price per unit for its purity, plus a making charge for craftsmanship, and sometimes wastage and VAT. Stones are priced separately. Ask the shop for a line-by-line breakdown.
+
+Q: What is the making charge in gold jewellery?
+A: It is the fee for crafting the piece, usually a percentage of the gold value or a fixed amount per vori. It varies with design complexity and the shop. Compare and negotiate, and check that it is clearly written on your invoice.
+
+Q: Does the tool tell me today's gold price?
+A: No. It does not provide market rates. You enter the price per vori you were quoted. For current rates, ask your jeweller or check a trusted trade source, and always match it with the purity of your item.
+
+Q: What are 22, 21 and 18 carat gold?
+A: Carat describes purity. A higher carat number means a higher proportion of pure gold, and price per vori is higher too. Check which carat your item or quotation uses, because the same weight can cost differently.
+
+Q: How accurate are weights from small jewellery scales?
+A: Accuracy depends on the scale. For purchases, use a calibrated digital scale in front of you. Small differences matter in gold, so ask for readings in grams to two decimals and compare them with the vori weight on the bill.
+
+Q: Can I use this to compare gold prices in different shops?
+A: Yes. Convert every quotation to the same unit and the same carat, then add the making charge. Then compare the totals. This avoids being misled by different units or charge structures.
+
+Q: Is selling price the same as buying price for gold?
+A: Usually not. Shops commonly deduct some amount when buying back, for reasons such as wastage and purity checks. Ask about the buy-back terms before you purchase, and keep the original invoice.
+
+
+## Rent & Bill Share Calculator
+URL: https://prothomalo.tech/tools/rent-share-calculator/
+Category: Land & Property
+
+This rent and bill share calculator splits house rent, electricity, gas, internet and other bills between flatmates. Give each person a weight, such as 2 for a large room and 1 for a small one, and each pays total divided by all weights times their own weight. Shared bills can be split equally.
+
+How to use:
+1. Enter the total rent: Type the monthly house rent in the weighted box.
+2. Enter shared bills: Put electricity, gas, internet and similar bills in the equal-split box.
+3. Add each person: Enter the name of each flatmate.
+4. Give each person a weight: Use the same number for equal rooms, or a higher number for a bigger or better room.
+5. Read each person's share: See what each person pays for rent, bills and the total.
+6. Share the result: Copy the figures and send them to everyone so each person can confirm.
+
+Frequently asked questions:
+Q: How does the weight work?
+A: Each person pays total divided by all weights, times their own weight.
+
+Q: Can I split only some bills equally?
+A: Enter shared bills in the equal-split box and rent in the weighted box.
+
+Q: How do I split rent fairly when rooms are different sizes?
+A: Give each person a weight that reflects their room, for example 2 for a large room and 1 for a small one. Each person pays the total divided by all weights times their weight. Add extra weight for attached bathrooms or balconies if you agree.
+
+Q: Should utilities be split equally or by room?
+A: Many flatmates split utilities such as electricity, gas and internet equally, since everyone uses them. Rent is often split by room weight. Choose what feels fair for your household and agree before the month starts. The tool supports both.
+
+Q: What if someone stays only part of the month?
+A: You can give them a smaller weight, or calculate by days in the month and adjust the total. Agree on the rule in advance. The easiest way is to compute each person's daily share and multiply by days stayed.
+
+Q: Can I split the rent unevenly for fixed reasons?
+A: Yes. Weights are flexible. Use any positive numbers, such as 1.5 for a medium room. The shares always add up to the total, so there is no leftover amount to argue about.
+
+Q: How do I include a one-time cost like a security deposit?
+A: Treat it separately from monthly rent. Agree who pays what at the start, often in the same proportion as rent weights. Record it in writing so refunds at move-out are divided the same way.
+
+Q: How do I handle a mess with meal costs?
+A: Meal and grocery costs are usually split by meals eaten or equally. This tool is for rent and bills. For meal accounts, keep a separate record and add each person's meal cost to their monthly total.
+
+Q: Does the tool round the numbers?
+A: Results are shown to two decimal places. Rounding can leave a very small difference in the total. Choose one person to absorb a poisha or round up and keep a tiny balance for the next month.
+
+Q: Is this tool useful for a landlord?
+A: It can help explain a split to tenants, but a landlord and tenants should rely on the tenancy agreement. The tool does not set rent, calculate rent increase or replace a legal agreement.
+
+Q: What if our electricity bill is on a prepaid meter?
+A: Add the recharge amount for the month into the equal-split bills box. If usage differs a lot between people, consider sub-meters or agree a fixed adjustment in advance.
+
+Q: How do we avoid disputes about shared costs?
+A: Agree on the method, write it down, share the monthly calculation and keep receipts. A transparent weighted formula like this one makes it clear why each person pays their amount, which reduces disagreements.
+
+
+## Admission Marks Calculator
+URL: https://prothomalo.tech/tools/admission-marks-calculator/
+Category: Education
+
+Admission score is a weighted sum: take each component (SSC GPA, HSC GPA, written or MCQ test), divide by its maximum, multiply by the weight in your university's circular, and add. For MCQ, marks equal correct answers minus the penalty for each wrong answer. Always take weights and penalties from the official circular.
+
+How to use:
+1. Collect the circular: Download the admission circular for your university and unit. Note the weight of each part and the test total.
+2. Enter your marks: Type your SSC GPA, HSC GPA and test marks along with the maximum value of each, such as 5.00 for GPA.
+3. Set the weights: Enter the marks each component contributes to the total, exactly as the circular describes.
+4. Calculate MCQ marks: For MCQ, enter correct answers, wrong answers and the penalty per wrong answer to get net marks.
+5. Read the total: The tool shows the contribution of each part and the final admission score so you can compare it with last year's cutoffs.
+
+Frequently asked questions:
+Q: Where do I find the weights?
+A: In the university's admission circular. Weights differ by university and unit.
+
+Q: What is the usual MCQ penalty?
+A: Many tests deduct 0.25 mark for each wrong answer, but check your circular.
+
+Q: How is negative marking calculated in MCQ?
+A: Subtract the penalty for each wrong answer from your correct answers. With 0.25 penalty, 60 correct and 16 wrong gives 60 - 4 = 56. The penalty value comes from the exam instructions, so confirm it before you rely on the result.
+
+Q: Is it worth guessing with negative marking?
+A: It depends on the penalty and how many options you can eliminate. With four options and a 0.25 penalty, the break-even chance of being right is one in five, so a blind guess (one in four) is slightly positive on average and eliminating an option helps more. Check your circular for the exact penalty.
+
+Q: Do unanswered questions lose marks?
+A: In most tests, a blank answer scores zero and is not penalised, while a wrong answer loses the penalty. Some exams differ, so read the instructions printed on the question paper or in the circular.
+
+Q: What if the circular uses percentages rather than marks?
+A: Treat the percentage as the weight out of 100. For example, 20 percent for HSC means a weight of 20 marks. Then use the same formula: result divided by maximum, multiplied by weight, summed across components.
+
+Q: Can I use this for medical or engineering admission?
+A: Yes, as long as you enter the weights and totals from that specific circular. Those admissions often add extra parts or minimum subject requirements, so check the official rules for eligibility as well as scoring.
+
+Q: Does the tool include the latest admission rules?
+A: No. It does not store any university's current rules or fees. You enter the weights yourself, which keeps the calculation correct for any year, as long as you copy them accurately from the circular.
+
+Q: How do I convert GPA to admission marks?
+A: Divide your GPA by the maximum, which is 5.00 for SSC and HSC, and multiply by the weight given for it. For example, 4.50 out of 5.00 with a weight of 20 gives 18 marks.
+
+Q: Why does my score differ from the university's published score?
+A: Common causes are a different weight, a scaled test score, a grade-based bonus, or rounding. Compare each component with the circular, and check whether the university applies extra rules such as quota or subject-specific bonuses.
+
+Q: What is a merit score?
+A: A merit score is the final number used to rank applicants for seats. Higher scores rank first. Whether you get a seat also depends on the number of seats and how other applicants score that year.
+
+Q: Can I calculate the score before the result is published?
+A: Yes. Use your expected test marks to estimate a range, for example a best case and a worst case. Treat it only as a planning estimate, because the actual marks decide the outcome.
+
+
+## Class Routine Maker
+URL: https://prothomalo.tech/tools/class-routine-maker/
+Category: Education
+
+A class routine is a weekly grid of days and periods showing which subject or activity happens when. With this free maker, set the days and periods, type subjects and times into the cells, and print or save the result as PDF. The routine stays in your browser and is never uploaded.
+
+How to use:
+1. Choose days and periods: Set the days you need, for example Sunday to Thursday, and the number of periods or time blocks per day.
+2. Add period times: Type the start and end time of each period in the header row so the grid shows exact timings.
+3. Fill in subjects: Click a cell and type the subject, room or teacher. Short labels keep the printed page readable.
+4. Add breaks and prayer time: Mark recess, lunch or prayer breaks as separate slots so the day looks realistic and balanced.
+5. Print or save as PDF: Press Print, select A4, and choose Save as PDF as the printer to keep a copy or share it.
+
+Frequently asked questions:
+Q: Is my routine saved?
+A: Yes, in this browser on this device. It is not uploaded anywhere.
+
+Q: How do I save as PDF?
+A: Press Print and choose Save as PDF as the printer.
+
+Q: How many periods should a school routine have?
+A: There is no single rule, because it depends on the school's hours and the education authority's guidance. Many routines use five to seven periods with a break. Use your institution's official timetable rules when making the real routine.
+
+Q: Can I use it as a study routine?
+A: Yes. Rename the periods as study blocks, fill in subjects such as Maths or Physics, and add breaks. A routine with clear blocks is easier to follow than a loose list of goals.
+
+Q: Does it work on a phone?
+A: It works in a mobile browser, though a larger screen is easier for editing a wide grid. Printing is usually simpler from a computer, but you can also save a PDF from a phone using the Print option.
+
+Q: Will my routine be lost if I close the tab?
+A: No. It is saved in the browser on that device and loads again next time. It can be lost if you clear site data or use a private window, so save a PDF copy for safety.
+
+Q: Can I print it in landscape?
+A: Yes. In the print dialog, choose landscape orientation and A4 paper. Landscape gives more width for many periods or long subject names.
+
+Q: Can several teachers share one routine?
+A: The routine is stored on one device, so sharing means exporting. Print it to PDF and send the file, or print copies. Each person can then keep or edit their own copy.
+
+Q: How do I add a prayer or lunch break?
+A: Use a normal slot for it. Type Break, Lunch or Prayer into the cell and set its time in the header. That keeps the other periods' times accurate.
+
+Q: Can I make a university routine with labs?
+A: Yes. Add the lab as a longer block by using adjacent periods or by writing the combined time in a single cell. Include course codes if there is space.
+
+Q: What is the best day order for a routine?
+A: Follow your institution's week. Many schools in Bangladesh run Sunday to Thursday, but some include Saturday, so choose the days that match your calendar.
+
+Q: Is the tool free and without sign-up?
+A: Yes. You do not need an account or an email. Open the page, build the routine, and print. Your data stays in your browser.
+
+
+## Bangla & English Alphabet Chart
+URL: https://prothomalo.tech/tools/bangla-alphabet-chart/
+Category: Education
+
+The Bangla alphabet (borno mala) is taught as 11 vowels (shorborno) and 39 consonants (benjonborno), plus kar vowel signs and the digits ০ to ৯. This free chart shows them all on one printable A4 sheet, with an English alphabet tab, so children can practise reading and writing at home or school.
+
+How to use:
+1. Open the Bangla tab: Start with the vowel and consonant chart. Review the full set of letters before printing.
+2. Switch to English if needed: Use the second tab for the English A to Z sheet, useful for children learning both scripts together.
+3. Press Print: Click the Print button to open your browser's print dialog.
+4. Choose A4 and quality: Select A4 paper, and use a normal or high-quality print mode so the letters stay sharp.
+5. Place it where kids see it: Stick the sheet on a wall near the study table, or laminate it for repeated use.
+
+Frequently asked questions:
+Q: How many letters are in the Bangla alphabet?
+A: Bangla is taught with 11 vowels and 39 consonants, plus signs and digits.
+
+Q: Can I print it?
+A: Yes. Press Print and choose A4.
+
+Q: How many letters are there in the Bangla alphabet?
+A: Bangla is taught with 11 vowels and 39 consonants, making 50 letters, plus vowel signs and digits. Some books list a few extra forms or compound letters separately, so check your child's textbook for the exact grouping.
+
+Q: What is the difference between shorborno and benjonborno?
+A: Shorborno are vowels, which can be pronounced on their own, such as অ and আ. Benjonborno are consonants, such as ক and খ, which are usually pronounced with a vowel sound attached. Children learn both groups together.
+
+Q: What are kar signs?
+A: Kar signs are the shapes vowels take when attached to a consonant. For example, the vowel আ becomes া, so ক plus া gives কা. The vowel অ has no visible kar sign.
+
+Q: At what age should a child start learning the alphabet?
+A: Children often begin recognising letters in pre-primary years, but readiness varies. Start with play and short sessions, and follow your child's pace and the school's guidance instead of pushing a fixed age.
+
+Q: Does the chart include Bangla digits?
+A: Yes. The chart shows the digits from ০ to ৯. Practising them next to the letters helps children read page numbers, dates and prices in Bangla books.
+
+Q: Can I print the English alphabet too?
+A: Yes. The second tab has an English A to Z sheet. This is useful for children learning both scripts in school, and you can print each tab as its own A4 page.
+
+Q: Which paper size and mode is best?
+A: A4 in portrait works well, with a normal or high print quality. If the letters look faint, check the printer settings for ink saving and turn it off.
+
+Q: Can adults use this to learn Bangla?
+A: Yes. Learners can use the sheet to learn letter shapes and vowel signs, and then practise with short words. For pronunciation, listening to a native speaker or a teacher helps alongside the chart.
+
+Q: Why do some books show different letter orders?
+A: Textbooks and publishers may group a few letters differently, for example the placement of ং, ঃ and ঁ. The chart follows a common teaching layout, so use your school book as the final reference.
+
+Q: Is it free to print for school use?
+A: The tool is free to use and print. For classroom use, print as many copies as needed. If you want to redistribute widely in a program, review the site's terms.
+
+
+## Math & Physics Formula Sheet
+URL: https://prothomalo.tech/tools/formula-sheet/
+Category: Education
+
+This free formula sheet collects the most used SSC and HSC formulas in algebra, geometry, trigonometry, mensuration and basic physics on one searchable, printable page. Filter by topic, copy a formula, or print a clean copy for revision. It covers common formulas, not the full syllabus.
+
+How to use:
+1. Choose a topic: Pick algebra, geometry, trigonometry, mensuration or physics to see formulas for that area only.
+2. Use the filter box: Type a keyword such as sphere or Ohm to narrow the list instantly.
+3. Read the conditions: Note when a formula applies, such as right-angled triangles for Pythagoras, before using it in a problem.
+4. Copy or print: Copy a single formula to your notes, or press Print to get the full sheet on A4.
+5. Practise with problems: Solve two or three questions per formula so you recall it with its method, not just its shape.
+
+Frequently asked questions:
+Q: Is this the complete syllabus?
+A: No. It covers the most used formulas. Follow your textbook for the full syllabus.
+
+Q: Can I print it?
+A: Yes. Press Print to get a clean copy.
+
+Q: Does the sheet cover the full SSC and HSC syllabus?
+A: No. It covers the most used formulas, not every chapter or derivation. Higher math and some physics topics need more detail than a sheet can hold, so follow your textbook and teacher for the complete syllabus.
+
+Q: Can I use a formula sheet in the exam hall?
+A: Usually not. Exam rules generally do not allow notes or formula sheets in the hall unless the paper says so. Use the sheet for preparation and revision only, and follow the board's exam instructions.
+
+Q: How do I memorise formulas quickly?
+A: Group them by topic, write them from memory, and test yourself. Link each one to a worked example. Spaced revision, a little each day, works better than reading them all once the night before.
+
+Q: What is the formula for the area of a circle?
+A: The area of a circle is pi multiplied by the radius squared, written as pi x r^2. If the radius is 7 cm, the area is about 153.94 square cm using pi = 3.14159.
+
+Q: What are the equations of motion?
+A: For constant acceleration, v = u + at, s = ut + (1/2)at^2 and v^2 = u^2 + 2as. Here u is initial velocity, v is final velocity, a is acceleration, t is time and s is displacement.
+
+Q: What is the quadratic formula?
+A: For ax^2 + bx + c = 0, the roots are x = (-b +/- sqrt(b^2 - 4ac)) / 2a. The part under the root, b^2 - 4ac, decides whether the roots are real and distinct, equal or not real.
+
+Q: Does it include chemistry formulas?
+A: This sheet focuses on math and basic physics. For chemistry, use your textbook for equations, mole concepts and periodic table data, since those need more context than a short list.
+
+Q: Why do I get a slightly different answer from the book?
+A: The most common reasons are a different value of pi, early rounding, or mismatched units. Keep full precision until the final step and use the same constants as the book.
+
+Q: Can I print the sheet on one page?
+A: You can print it on A4 with the Print button. If the list is long, your browser may use more than one page. Print preview shows the page count before you print.
+
+Q: Is it updated to the current curriculum?
+A: The sheet focuses on stable, widely used formulas, but it cannot track every curriculum change. If your textbook uses different notation or adds topics, follow the textbook for your exam.
+
+
+## Bangla Calendar (Bongabdo)
+URL: https://prothomalo.tech/tools/bangla-calendar/
+Category: Date & Calendar
+
+This free Bangla calendar shows any month of any Bangla year as a grid, with the English date beside each Bangla day, the weekday names and today highlighted. It follows the revised Bangladesh calendar, where the year begins on 14 April, and it lets you move between months with arrows or pick a year and month directly.
+
+How to use:
+1. Open the current month: The page opens on the Bangla month that contains today, with today's cell highlighted.
+2. Move by arrow: Use the previous and next arrows to go one month at a time. The year changes automatically after Choitro.
+3. Jump to a year or month: Type a Bangla year such as 1433 in the year box and choose a month from the list.
+4. Read both dates: Each cell shows the Bangla day with the English date beside it. The top of the page shows which English months the Bangla month covers.
+5. Print if needed: Press Print to get a clean month sheet without buttons and menus.
+
+Frequently asked questions:
+Q: Which calendar does it follow?
+A: The revised Bangladesh calendar, where the year starts on 14 April.
+
+Q: Does it show holidays?
+A: Not yet. Check the government gazette for official holidays.
+
+Q: Which Bangla calendar does this page follow?
+A: It follows the revised Bangladesh calendar, where the year starts on 14 April. The first five months have 31 days, the next months have 30, and Falgun gets one extra day in a leap year. This makes the dates nearly fixed against the English calendar.
+
+Q: What is today's Bangla date?
+A: Open the page and today's cell is highlighted in the current Bangla month, showing both the Bangla day and the English date. You can also use the date converter to enter a day and see its Bangla date together with the weekday.
+
+Q: How many days are there in each Bangla month?
+A: Boishakh to Bhadro have 31 days each. Ashwin to Magh have 30 days each. Falgun has 30 days, or 31 in a leap year, and Choitro has 30 days. A normal year adds up to 365 days and a leap year to 366.
+
+Q: When does the Bangla new year start?
+A: Pohela Boishakh falls on 14 April every year in the revised Bangladesh calendar. In 2026 it is a Tuesday and begins year 1433. In 2027 it is a Wednesday and begins year 1434, so the weekday changes while the date stays fixed.
+
+Q: Does the calendar show public holidays?
+A: No. It shows Bangla and English dates only. Holidays are fixed by the government, and religious days depend on moon sighting. Check the official gazette or announcements for holidays instead of relying on a date calendar.
+
+Q: Can I view a past or future Bangla year?
+A: Yes. Type any Bangla year in the year box, choose the month and the grid updates. You can also use the arrows to move across years. The same rule is applied to every year, so far-away years follow the same pattern.
+
+Q: Why does a Bangla month cover two English months?
+A: The Bangla year starts on 14 April, in the middle of an English month, so every Bangla month begins around the 13th to 16th of an English month. Each Bangla month therefore ends in the following English month.
+
+Q: Can I print the calendar?
+A: Yes. Use the Print button to get a clean sheet of the month you are viewing. The menus and buttons are hidden in the print layout. Print one page per month if you want a full-year set for a wall.
+
+Q: Why is the week shown starting on Saturday?
+A: The calendar uses the Bangladeshi week, which starts on Saturday and ends on Friday, the weekly day of prayer and holiday. If you are used to a Sunday or Monday start, read the weekday headings once before using the grid.
+
+
+## Application Writer (Bangla & English)
+URL: https://prothomalo.tech/tools/application-generator/
+Category: Govt & Daily Life
+
+Choose school leave, office leave or job application, pick Bangla or English, fill in your details and get an editable draft you can copy or print. The text is a template, so read it, adjust it to your situation and check the format your school or employer expects before sending.
+
+How to use:
+1. Choose the application type: Select school leave, office leave or job application. Each has its own fields and wording.
+2. Choose the language: Pick Bangla or English. You can switch and compare, but you may need to retype names in the other script.
+3. Fill in the fields: Enter your name, the recipient, dates, reason and any other details asked. Leave out what does not apply.
+4. Edit the draft: The generated text appears in an editable box. Change the wording, shorten it or add a line before you use it.
+5. Copy or print: Copy the text to paste into a document or message, or use Print to make a paper copy. Sign it by hand if a signature is expected.
+
+Frequently asked questions:
+Q: Can I edit the draft?
+A: Yes. The text box is editable before you copy or print.
+
+Q: Which applications are included?
+A: School leave, office leave and job application, each in Bangla and English.
+
+Q: Are the applications written automatically for me?
+A: The tool fills a template with the details you enter and shows the result in a text box. It is not a personalised letter, so you should read it and adjust the wording to fit your situation.
+
+Q: Can I change the text after it is generated?
+A: Yes. The box is editable. Fix names, change dates, shorten sentences or add a line before you copy or print it. Your edits stay on the page until you leave or reset it.
+
+Q: Does it work in Bangla?
+A: Yes. You can choose Bangla for each application type. Type Bangla or English in the fields as needed. Check that names and dates appear the way you want in the final text.
+
+Q: Is my information saved or uploaded?
+A: No. The text is built in your browser, nothing is sent to a server by this page and your details disappear when you close or refresh the tab.
+
+Q: Will my school or office accept this?
+A: That depends on them. Many accept a simple signed letter, but some require a specific form or an online request. Check their rules and use this only as a starting draft.
+
+Q: Can I use it for a government job?
+A: You can use the job application template as a draft, but government circulars usually specify the exact method, documents and format. Follow the circular first and adapt the text to it.
+
+Q: How do I print the application?
+A: Use the Print option on the page or copy the text into a document and print from there. Sign by hand after printing when a signature is expected.
+
+Q: What should I write as the reason for leave?
+A: Write the true reason in one or two plain lines, such as illness or a family event. Attach supporting papers like a medical certificate if your institution asks for them.
+
+Q: Can I send it by email or messaging app?
+A: Yes, if the recipient accepts it. Copy the text into the message or a document and attach any required files. Use a clear subject line and your full name.
+
+
+## CV Maker (Bangla & English)
+URL: https://prothomalo.tech/tools/cv-generator/
+Category: Govt & Daily Life
+
+Fill in your details, education, experience and skills, watch the one-page CV update live, then press Print to save it as PDF from your browser. Write in Bangla or English, with one item per line in the list fields. No sign-up, and your information stays in your browser.
+
+How to use:
+1. Enter your basic details: Type your name, phone, email and address. Add the job title you want or a short profile line if you like.
+2. Add education: Write one item per line, for example the degree, the institution and the year. Start with the most recent.
+3. Add experience: Write one item per line with the role, the organisation and the period. Add a short note about what you did if there is space.
+4. Add skills: List skills one per line, such as software, languages or practical abilities that fit the job.
+5. Check the preview and print: Read the live preview, fix errors and press Print. In the print window choose Save as PDF or send it to a printer.
+
+Frequently asked questions:
+Q: Is my information uploaded?
+A: No. Everything stays in your browser.
+
+Q: Can I write in Bangla?
+A: Yes. Type Bangla or English in any field.
+
+Q: Do I need to sign up to make a CV?
+A: No. You can open the page, fill the form and print right away. There is no account, no payment and no download of an app, and the tool works in a normal browser on a phone or a computer.
+
+Q: How do I save the CV as a PDF?
+A: Press the Print button and in the print window choose Save as PDF as the destination, then save the file. On some phones the option is called Save as PDF or Share in the print preview.
+
+Q: Is my personal information uploaded?
+A: No. The CV is built in your browser and nothing is sent to a server by this page. Your text disappears when you close or refresh the tab, so keep your own copy if you want to reuse it.
+
+Q: Can I write my CV in Bangla?
+A: Yes. You can type Bangla, English or both in any field. If a Bangla font looks different in the PDF, check the preview before you print and adjust long lines so they do not wrap awkwardly.
+
+Q: How do I enter several items in education or skills?
+A: Put each item on its own line. Press Enter after each one. The tool turns every line into a separate entry in the preview, so avoid commas that join unrelated items.
+
+Q: Should I add a photo?
+A: Add a photo only if the circular asks for it. Many employers do not require one. If a passport-size photo is required, follow the instructions in the circular.
+
+Q: How long should my CV be?
+A: One page is enough for most beginners and early career applicants. Include only what helps for the job. If you have a long career, keep the most relevant roles and shorten older ones.
+
+Q: Will this CV pass automated screening?
+A: The layout is simple text, which is easier for many systems to read, but no tool can promise results. Use clear headings and words that match the job description honestly.
+
+Q: Can I edit the CV later?
+A: You can edit the fields anytime while the page is open. Because nothing is saved after you leave, copy your text into a document or save the PDF so you can come back to it.
+
+
+## NU Honours 1st Year Result
+URL: https://prothomalo.tech/tools/nu-honours-1st-year-result/
+Category: Results & Admission
+
+The official National University Honours 1st year result is published on the NU result portal, with notices on nu.ac.bd. You need your exam roll, registration number and exam year. This page is a quick link that takes you to the official site. It is not the publisher, so always confirm your result there.
+
+How to use:
+1. Collect your numbers: Find your exam roll number, your registration number and the exam year. Your admit card and your registration card carry these. Roll and registration are different numbers, so do not mix them up.
+2. Enter them on this page: Type the roll, registration and exam year in the form above, then press View result. The page keeps your details only to show them back to you for copying.
+3. Wait for the countdown: A short countdown runs and then the official National University result site opens in a new tab or window.
+4. Choose the right options: On the official site select Honours as the degree and 1st Year as the year. Enter the roll, registration and exam year exactly as before.
+5. Read and save your result: Check your name, roll and each course line. Save a screenshot or print the page, and then confirm anything unclear with your college.
+
+Frequently asked questions:
+Q: Where is the official NU result?
+A: On the National University result portal at results.nu.ac.bd. Notices are on nu.ac.bd.
+
+Q: Why do I have to enter the details again on the official site?
+A: This page is a quick link. We show your details in the popup so you can copy them. When live lookup is switched on, the result can also appear here.
+
+Q: Do I need a captcha?
+A: The official NU result page does not ask for one at the moment. If that changes, use the official site directly.
+
+Q: Does my 1st year result decide if I move to 2nd year?
+A: In general, progression depends on the university rules about passing the required courses in the year. The exact conditions are written in the NU rules and in the official notice, so read them or ask your college instead of relying on rumours.
+
+Q: What is the difference between roll and registration here?
+A: The exam roll identifies you for that specific examination, while the registration number identifies you as a student of the university. The official check needs both, along with the exam year, to find your record.
+
+Q: My result shows fewer courses than I expected. What now?
+A: Compare the online list with your admit card and syllabus. If a course is missing, contact your college office promptly with your admit card. They can raise it with the university through the proper channel.
+
+Q: Can I check the result for a friend?
+A: Yes, if you have their roll, registration number and exam year. Share such details only with people you trust, because they identify a student record.
+
+Q: Is a screenshot enough as proof?
+A: A screenshot helps for personal reference, but the official marksheet from the university is the valid document. Use the screenshot only until the formal papers are issued.
+
+Q: Why does the official site say data not found?
+A: The usual causes are a wrong exam year, a mismatched registration number or the result not being published for your session yet. Re-check each number against your cards and read the official notice.
+
+Q: Will this page show my marks directly?
+A: No promise is made about showing marks here. The reliable path is the official portal that this page links to. If live lookup is ever offered, confirm it against the official site.
+
+Q: Where can I find the official publication notice?
+A: Notices are posted on the National University website at nu.ac.bd. Dates, special instructions and re-scrutiny rules are given there, not on this page.
+
+Q: Should I buy a result or marksheet service online?
+A: No. Official results are free to view. Anyone selling access, early results or changes is not an authorised channel, and such offers are a common scam.
+
+
+## NU Honours 2nd Year Result
+URL: https://prothomalo.tech/tools/nu-honours-2nd-year-result/
+Category: Results & Admission
+
+Open the official National University Honours 2nd year result through this quick link. Enter your exam roll, registration number and exam year, and you are sent to the official NU result portal. This site is not the publisher and is not affiliated with the university, so confirm everything on the official site.
+
+How to use:
+1. Check your 2nd year admit card: Note your exam roll number and the exam year printed on it. Roll numbers can differ from the first year, so do not reuse an old number.
+2. Find your registration number: The registration number stays with you across years. Take it from your registration card or college record.
+3. Fill in the form on this page: Enter roll, registration and exam year and press View result.
+4. Continue on the official site: After the countdown the NU result portal opens. Select Honours, choose 2nd Year and enter the same details.
+5. Verify and keep a copy: Read each course line carefully, save a screenshot and talk to your college if anything looks wrong.
+
+Frequently asked questions:
+Q: Where is the official NU result?
+A: On the National University result portal at results.nu.ac.bd. Notices are on nu.ac.bd.
+
+Q: Why do I have to enter the details again on the official site?
+A: This page is a quick link. We show your details in the popup so you can copy them. When live lookup is switched on, the result can also appear here.
+
+Q: Do I need a captcha?
+A: The official NU result page does not ask for one at the moment. If that changes, use the official site directly.
+
+Q: Why does my 2nd year result matter for the 3rd year?
+A: Moving ahead normally depends on meeting the university's rules about passed courses. Read the current NU regulations or ask your department for the exact conditions rather than guessing from friends.
+
+Q: Can I use my 1st year roll to check the 2nd year result?
+A: No. Each examination has its own exam roll, so use the roll from your 2nd year admit card. Registration stays the same.
+
+Q: What if I failed one course?
+A: Check the official notice for rules about retaking or improvement exams and the form fill-up dates. Your college can guide you on the process for your session.
+
+Q: Is the result on this page final?
+A: This page does not publish a result at all. The official NU portal is the source. Even there, the signed marksheet issued by the university is the document of record.
+
+Q: Do I need internet banking or a mobile number?
+A: Viewing the result needs only your roll, registration and exam year. If any site asks for payment or banking details to show a result, close it.
+
+Q: Why does the portal ask me to choose the year?
+A: Because the same portal holds many degrees and years. Choosing Honours and 2nd Year points the search at the right result set.
+
+Q: My name is spelled wrongly on the result. What now?
+A: Do not ignore it. Contact your college with your registration card and ask how to submit a correction through the university's official procedure.
+
+Q: Can I download a PDF from this page?
+A: No. This page links out. If the official portal offers a printable page, you can print or save it from there.
+
+Q: What if the result opens but shows no marks?
+A: Some views show grades only. If you need a mark breakdown, check the official notice about marksheet issue and ask your college.
+
+
+## NU Honours 3rd Year Result
+URL: https://prothomalo.tech/tools/nu-honours-3rd-year-result/
+Category: Results & Admission
+
+Use this quick link to reach the official National University Honours 3rd year result. Have your exam roll, registration number and exam year ready. You will be redirected to the official NU portal. This page is not the publisher and not affiliated with the university, so verify all details on the official site.
+
+How to use:
+1. Gather the three identifiers: Find the 3rd year exam roll, the registration number and the exam year. The exam roll comes from the 3rd year admit card.
+2. Type them here: Enter the details in the form and press View result so that they are ready to copy.
+3. Open the official portal: After the countdown the National University result site opens. Choose Honours and then 3rd Year.
+4. Submit the same details: Enter roll, registration and exam year. If the result is published for your session, it appears.
+5. Review, save and plan: Check every course line, including practical or viva where listed. Take a screenshot and make a list of any courses that need action before the final year.
+
+Frequently asked questions:
+Q: Where is the official NU result?
+A: On the National University result portal at results.nu.ac.bd. Notices are on nu.ac.bd.
+
+Q: Why do I have to enter the details again on the official site?
+A: This page is a quick link. We show your details in the popup so you can copy them. When live lookup is switched on, the result can also appear here.
+
+Q: Do I need a captcha?
+A: The official NU result page does not ask for one at the moment. If that changes, use the official site directly.
+
+Q: Is the 3rd year result needed for the final year exam?
+A: Entry to the final year generally depends on the university's progression rules and on completing required forms. Check the official NU regulations and notices for the details that apply to your session.
+
+Q: Why do some students see practical or viva lines?
+A: Many subjects assess practical or oral components. Whether they appear together with the written result or later depends on the department and session. Confirm with your college if a line looks incomplete.
+
+Q: Can I improve a 3rd year grade?
+A: The university has rules about improvement attempts and the number of chances. Those rules and dates appear in official notices, so read them before you decide.
+
+Q: Does this page apply my result to my CGPA?
+A: No. It only links to the official site. You can use our CGPA calculator to estimate, but the official figure comes from the university.
+
+Q: I entered everything correctly but it says invalid. Why?
+A: Check the exam year and the year dropdown first. An invalid message can also mean the result is not yet released for your session.
+
+Q: Where do I find the final year form notice?
+A: On the National University website at nu.ac.bd, in the notice section. This site does not publish those notices.
+
+Q: Can someone fix my result for a fee?
+A: No. Any offer to change marks or provide early results is fraudulent. Report it to your college.
+
+Q: Why do two friends see different layouts?
+A: Layouts can vary by subject and session. What matters is that the course lines and your identifiers are correct.
+
+Q: What should I save from the result?
+A: Save a screenshot, your roll and registration numbers and the date you checked. Keep the formal marksheet safe once issued.
+
+
+## NU Honours 4th Year Result
+URL: https://prothomalo.tech/tools/nu-honours-4th-year-result/
+Category: Results & Admission
+
+The final-year National University Honours result is published on the official NU result portal. Enter your exam roll, registration number and exam year here and you are sent to that site. This page is not the publisher and not affiliated with the university, so confirm your result and CGPA on the official portal.
+
+How to use:
+1. Prepare your final-year details: Take the exam roll from your 4th year admit card, the registration number from your registration card and the year in which the final exam was held.
+2. Enter the details on this page: Fill in the form and press View result. Your details are shown so that you can copy them to the official site.
+3. Go to the official portal: After the countdown the NU result website opens. Choose Honours and 4th Year.
+4. Submit and read carefully: Look at each course line, the viva or practical entries where shown and the final grade information. Check that the name and numbers are yours.
+5. Save and plan next steps: Take a screenshot. Then read the official notice about transcript, certificate and any other documents so you know the process for your session.
+
+Frequently asked questions:
+Q: Where is the official NU result?
+A: On the National University result portal at results.nu.ac.bd. Notices are on nu.ac.bd.
+
+Q: Why do I have to enter the details again on the official site?
+A: This page is a quick link. We show your details in the popup so you can copy them. When live lookup is switched on, the result can also appear here.
+
+Q: Do I need a captcha?
+A: The official NU result page does not ask for one at the moment. If that changes, use the official site directly.
+
+Q: Is the 4th year result the final degree result?
+A: It is the last examination of the Honours programme and completes the degree requirements, but how the overall outcome is computed and announced follows the university's rules. Read the official notice for your session to see how it is presented.
+
+Q: When can I get my certificate?
+A: The timing and process are decided by the university and announced in official notices. This site cannot give dates. Ask your college or read the notice on nu.ac.bd for the current procedure.
+
+Q: What is the difference between a transcript and a certificate?
+A: A transcript lists your course results and grades, while a certificate confirms that the degree was awarded. Both are issued through the university's official channels, not by this website.
+
+Q: Can I apply for masters straight after the result?
+A: Masters admission has its own notice, eligibility rules and application steps. Check the NU admission notice rather than relying on this page.
+
+Q: What if I failed a final-year course?
+A: Look in the official notice for retake or improvement rules and the form fill-up schedule. Your department can tell you which options apply to your session.
+
+Q: Does this page calculate my final CGPA?
+A: No. It links to the official site. If you want a rough estimate for planning, use the CGPA calculator on this website and treat the result as an estimate only.
+
+Q: Why does the portal show no result for me?
+A: Reasons include a wrong exam year, a mismatched registration number or the result not being released yet for your session. Recheck your numbers and read the official notice.
+
+Q: Can someone change my final result for money?
+A: No. Offers to alter marks, grades or certificates are scams or illegal. Report them to your college or the university.
+
+Q: Should I print the online result?
+A: You may print it for your own reference, but formal verification for jobs or study uses the official documents issued by the university.
+
+
+## NU Honours Admission Result
+URL: https://prothomalo.tech/tools/nu-honours-admission-result/
+Category: Results & Admission
+
+National University Honours 1st year admission results are published on the official NU admission site, with notices on nu.ac.bd. You need your admission roll and, on the official form, possibly other application details. This page is only a quick link to that site. It is not the publisher, so confirm your result there.
+
+How to use:
+1. Find your admission roll: Take the admission roll number from your application confirmation or SMS. This is not your HSC roll or registration number.
+2. Enter it on this page: Type the roll and press View result.
+3. Open the official admission site: After the countdown the NU admission site opens. Look for the admission result or applicant section.
+4. Provide the details asked: Use the roll and any other detail the official form asks for, such as a PIN or other information from your application.
+5. Read the next-step instructions: If you were selected, read what the page says about enrolment and the notice for deadlines. Save a screenshot of the result.
+
+Frequently asked questions:
+Q: What do I need on the official site?
+A: Your admission roll number. The form may also ask for other details from your application.
+
+Q: The link does not open my result directly. Why?
+A: NU admission pages change each year, so this link may change. Check the NU admission notice if it does not open.
+
+Q: Is my admission roll the same as my HSC roll?
+A: No. The admission roll is given when you apply for admission. It is different from the HSC roll or registration. Look for it in your application confirmation or SMS.
+
+Q: What if I am not selected in the first list?
+A: Official notices sometimes describe later lists or other options when seats remain. Read the NU admission notice for the current cycle instead of relying on rumours.
+
+Q: Can I change my subject or college after selection?
+A: Whether changes are allowed and how is decided by the university and written in the official notice. This site cannot make or promise changes.
+
+Q: Why does this link not open my result directly?
+A: Admission pages and addresses change between cycles. Use the NU website notice to find the current admission result address if the link fails.
+
+Q: Do I need to pay to see the result?
+A: No. Viewing the result is free. Payments for enrolment are made only as the official notice directs, and only through official channels.
+
+Q: Does selection mean my admission is complete?
+A: Not always. Many cycles require a confirmation or enrolment step, with documents and fees as the notice states. Read the instructions on the official result page.
+
+Q: Can another person check my result?
+A: Yes, if they have your admission roll and any other details the form needs. Share these only with trusted family members.
+
+Q: What if the site is down?
+A: Wait and try again later. The site can be slow when many applicants log in. Do not use unofficial sites as a substitute.
+
+Q: Where are the official dates published?
+A: On the National University website at nu.ac.bd in the admission notice section.
+
+
+## MBBS & BDS Admission Result
+URL: https://prothomalo.tech/tools/mbbs-bds-admission-result/
+Category: Results & Admission
+
+MBBS and BDS admission test results are published on the official DGHS result portal, with notices on dgme.gov.bd and dghs.gov.bd. You need your admission test roll number. This page is a quick link to the official site. It is not the publisher and not affiliated with the authorities, so confirm everything there.
+
+How to use:
+1. Find your admission test roll: Locate the roll number printed on your admit card for the medical admission test.
+2. Enter it on this page: Type the roll and press View result.
+3. Open the official portal: After the countdown the official result portal opens in a new tab.
+4. Submit the roll there: Enter the roll number on the official form. The portal shows the result if it has been published.
+5. Read the next steps: Save a screenshot, then read the official notice on dgme.gov.bd or dghs.gov.bd for the following stages and their schedule.
+
+Frequently asked questions:
+Q: Where is the official medical result?
+A: On the DGHS result portal at result.dghs.gov.bd. Notices are on dgme.gov.bd and dghs.gov.bd.
+
+Q: Can I apply for re-scrutiny?
+A: Re-scrutiny rules and dates are published in the official notice. Read it on dgme.gov.bd.
+
+Q: Where exactly is the MBBS result published?
+A: On the official result portal of DGHS, with notices on dgme.gov.bd and dghs.gov.bd. This page links to the portal but does not publish results itself.
+
+Q: Does passing the test guarantee a government seat?
+A: No. Seat allocation follows the official rules, merit order and availability described in the circular. Qualifying and being allotted a seat are separate stages.
+
+Q: What is a waiting list?
+A: A waiting list may be published when seats remain after selection. Whether one exists and how it works is stated only in the official notice.
+
+Q: Can I apply for re-scrutiny?
+A: The rules, fees and deadlines are decided by the authorities and published in the official notice. Read it carefully before you apply.
+
+Q: Is there a separate result for BDS?
+A: Medical and dental results are often handled through the same overall process, but the notice explains how the stages work for each programme. Check the official notice for the current cycle.
+
+Q: Will I see my marks on the portal?
+A: That depends on what the official portal displays for the current cycle. This page cannot promise it, so check the portal directly.
+
+Q: What if the roll is not found?
+A: Check each digit against your admit card. If it still fails, read the official notice and contact the helpline listed there.
+
+Q: Do I need an internet cafe or agent?
+A: No. You only need a phone or computer. Avoid agents who charge for something that is free to view.
+
+Q: Can I use this page for private medical colleges?
+A: This page links to the central result portal. For private medical college processes, follow the official notice and the college's own instructions.
+
+
+## DU Admission Result
+URL: https://prothomalo.tech/tools/du-admission-result/
+Category: Results & Admission
+
+Dhaka University admission test results are published on the official DU admission portal, with notices on du.ac.bd. You need your admission roll. This page is a quick link that takes you to the official site. It is not the publisher and not affiliated with the university, so confirm your result there.
+
+How to use:
+1. Locate your admission roll: Find the roll on your admit card or application receipt for the DU admission test.
+2. Type it on this page: Enter the roll in the form and press View result.
+3. Wait for the redirect: After the countdown the official DU admission portal opens in a new tab.
+4. Look up the result: Enter your roll on the official portal and follow the instructions it gives for your unit.
+5. Save and read the notice: Save a screenshot and read the official notice for what to do next, including the subject-choice or enrolment stage if one is announced.
+
+Frequently asked questions:
+Q: Where is the official DU result?
+A: On the DU admission portal at admission.eis.du.ac.bd.
+
+Q: Can I check by SMS?
+A: DU sometimes allows SMS results. The exact format is in the official notice for your unit.
+
+Q: Which website publishes the DU result?
+A: The official DU admission portal and the notice section of du.ac.bd. This page links to the portal but does not publish results.
+
+Q: Can I check my result by SMS?
+A: The university sometimes announces an SMS option in its notice. If it does, the exact format and charges are written there, so follow the notice and not an unofficial message.
+
+Q: Is the result released unit by unit?
+A: The notice for each year explains how results are published. Do not assume the order. Check the official notice for your unit.
+
+Q: What happens after I qualify?
+A: The notice describes the next stage, which may include choosing a subject, verifying documents and enrolling. Follow the dates and instructions given there.
+
+Q: What if I did not qualify?
+A: Read the official notice about any further lists or other options. Other public and private universities also have their own admission processes, so keep an eye on their notices.
+
+Q: Is there a re-scrutiny option?
+A: If the university offers one, the rules and deadlines are in the official notice. Read them carefully before you act.
+
+Q: The portal does not show my roll. What should I do?
+A: Check each digit against your admit card, confirm the result for your unit has been published and wait if the portal is busy. If the problem persists, follow the contact details in the official notice.
+
+Q: Can I use this page on a phone?
+A: Yes. The form and the official portal both work on a mobile browser, though a larger screen can make reading the notice easier.
+
+Q: Does this site charge for the result?
+A: No. This page is free, and the official result is free to view. Do not pay anyone claiming otherwise.
+
+
+## GST Cluster Admission Result
+URL: https://prothomalo.tech/tools/gst-admission-result/
+Category: Results & Admission
+
+The GST cluster admission result is published on the official site gstadmission.ac.bd, where you log in with the details from your application. This page is a quick link to that site. It is not the publisher and not affiliated with GST or any university, so always confirm your result on the official site.
+
+How to use:
+1. Collect your application details: Find your roll, application ID and password from your application receipt or messages.
+2. Enter the roll on this page: Type the roll and press View result.
+3. Open the official site: After the countdown gstadmission.ac.bd opens in a new tab.
+4. Log in with your application details: Use the application ID and password you got when applying. Do not share them.
+5. Follow the instructions shown: Read what the page says about your result and the next stage, and save a screenshot. Check the official notice for dates.
+
+Frequently asked questions:
+Q: Where is the official GST result?
+A: Only on gstadmission.ac.bd. Avoid unofficial sites.
+
+Q: What do I need to log in?
+A: Use the application ID and password from your application.
+
+Q: Does passing the test give me a university seat?
+A: Not by itself. Seat allocation follows the official rules and process for the cycle, which may include preferences and later stages. Read the circular and notice for details.
+
+Q: I forgot my password. What do I do?
+A: Use the recovery option on the official site if one exists, or follow the help instructions in the notice. Do not give your details to unofficial helpers.
+
+Q: Which universities take part in the cluster?
+A: The list is stated in the official circular for the cycle. It can change, so do not rely on old lists.
+
+Q: Can I give my preferences after seeing the result?
+A: That depends on the process for the cycle. If a preference stage exists, the official notice tells you when and how.
+
+Q: What if my roll is not found?
+A: Check the digits against your admit card and confirm the result has been published. If the problem persists, use the contact details in the official notice.
+
+Q: Is there a re-scrutiny option?
+A: If one is offered, rules and deadlines appear in the official notice. Read them before applying.
+
+Q: Does this page show my marks?
+A: No. It links to the official site, which decides what it shows.
+
+Q: Is the GST site the same as a university's own site?
+A: No. The cluster site handles the combined process. Later steps may take place on a university's own site as the notice states.
+
+Q: Can I check on mobile?
+A: Yes. The official site opens in a mobile browser, though forms may be easier on a larger screen.
+
+
+## Agricultural Cluster Admission Result
+URL: https://prothomalo.tech/tools/agri-cluster-admission-result/
+Category: Results & Admission
+
+The agricultural cluster admission result is published by the official cluster admission site for the public agricultural universities. You need the PIN and password from your application. This page is a quick link only. It is not the publisher and not affiliated with any university, so confirm everything on the official site.
+
+How to use:
+1. Find your application details: Look for your roll, PIN and password in your application receipt or messages.
+2. Enter the roll on this page: Type the roll and press View result.
+3. Open the official site: After the countdown the official cluster admission site opens. If it does not, find the current address in the official circular.
+4. Sign in with your PIN and password: Use the details you got during application. Do not share them with anyone.
+5. Read and save: Read the result and the instructions for the next stage, then save a screenshot and check the notice for dates.
+
+Frequently asked questions:
+Q: Where is the official result?
+A: On the agricultural cluster admission site. Check the circular for the current address.
+
+Q: What do I need to sign in?
+A: The PIN and password you got when you applied.
+
+Q: Which universities are in the agricultural cluster?
+A: The list is stated in the official circular for the cycle. It can change, so rely on the current circular instead of older lists.
+
+Q: Do I need a PIN even to check the result?
+A: The official site normally asks you to sign in with the PIN and password from your application. Confirm the current method on the site.
+
+Q: What if I forgot my password?
+A: Look for a recovery option on the official site or follow the help guidance in the circular. Never give your details to a stranger.
+
+Q: Does passing mean a seat in my preferred university?
+A: No. Allocation follows the official rules and any preference stage. Read the notice for how seats are decided.
+
+Q: Is there a waiting list?
+A: Whether one is used is stated only in the official notice. Do not rely on rumours.
+
+Q: Can I apply for re-scrutiny?
+A: If offered, rules and deadlines are in the official notice.
+
+Q: The official site does not open. What next?
+A: The address may have changed. Check the circular or notices of the participating universities for the current link.
+
+Q: Does this page store my PIN?
+A: This page does not need your PIN. Never enter your password on any site except the official one.
+
+Q: Can I check using only a mobile?
+A: Yes. The official site works in mobile browsers.
+
+
+## RUET Admission Result
+URL: https://prothomalo.tech/tools/ruet-admission-result/
+Category: Results & Admission
+
+Rajshahi University of Engineering and Technology (RUET) publishes its admission results on its official admission portal, with notices on ruet.ac.bd. You need your admission roll. This page is a quick link only. It is not the publisher and not affiliated with RUET, so confirm everything on the official portal.
+
+How to use:
+1. Find your admission roll: Locate the roll on your admit card or application receipt for the RUET admission test.
+2. Type it on this page: Enter the roll number in the form and press View result.
+3. Wait for the redirect: After the countdown the official RUET admission portal opens in a new tab.
+4. Follow the portal instructions: Enter your roll and any other detail the official portal asks for, and read what it displays.
+5. Save and read the notice: Save a screenshot and read the official notice for the next stage, such as department choice or enrolment, if one is announced.
+
+Frequently asked questions:
+Q: Where is the official RUET result?
+A: On the RUET admission portal at admission.ruet.ac.bd.
+
+Q: What happens after the merit list?
+A: Selected candidates log in to the portal to submit their department choices. Dates are in the official notice.
+
+Q: Which website publishes the RUET result?
+A: The official RUET admission portal and the notice section of ruet.ac.bd. This page links to the portal but does not publish or hold any result itself.
+
+Q: Is this site affiliated with RUET?
+A: No. This is an independent helper page and is not affiliated with RUET or any university. It only provides a link, so always confirm your result and instructions on the official RUET site.
+
+Q: Does this page show the exam date or cut-off?
+A: No. Dates, cut-offs, seat numbers and fees change by cycle and are not stated here. Read them in the official circular and notices published by the university.
+
+Q: What happens after I am selected?
+A: The official notice describes the next stage, which may involve logging in to the portal, giving department choices and completing enrolment steps. Follow the instructions and deadlines written there.
+
+Q: What if I am not selected?
+A: Read the official notice about any waiting list or further process. Other universities have their own admission processes, so also keep an eye on their notices and circulars.
+
+Q: The portal does not show my roll. What should I do?
+A: Check every digit against your admit card, confirm the result has been published and wait if the portal is busy. If the problem continues, use the contact details in the official notice.
+
+Q: Is there a re-scrutiny option?
+A: If the university offers one, the rules and deadlines are in the official notice. Read them carefully before you act, and do not trust anyone who promises to change marks.
+
+Q: Can I use this page on a phone?
+A: Yes. The form and the official portal both work in a mobile browser, though a larger screen can make reading notices and filling choices easier.
+
+Q: Does this site charge for the result?
+A: No. This page is free and the official result is free to view. Do not pay anyone who claims they can show or change a result for money.
+
+
+## JnU Admission Result
+URL: https://prothomalo.tech/tools/jnu-admission-result/
+Category: Results & Admission
+
+Jagannath University (JnU) publishes its admission test results through its official admission site, with notices on jnu.ac.bd. You need your admission roll. This page is a quick link only. It is not the publisher and not affiliated with JnU, so confirm everything on the official site.
+
+How to use:
+1. Find your admission roll: Locate the roll on your admit card or application receipt for the JnU admission test.
+2. Type it on this page: Enter the roll number in the form and press View result.
+3. Wait for the redirect: After the countdown the official JnU admission site opens in a new tab.
+4. Follow the site instructions: Enter your roll and any other detail the official site asks for, and read what it displays for your unit.
+5. Save and read the notice: Save a screenshot and read the official notice for the next stage, such as subject choice or enrolment, if one is announced.
+
+Frequently asked questions:
+Q: Where is the official JnU result?
+A: On the JnU admission site at jnuadmission.com.
+
+Q: What do I need to see my result?
+A: Your admission roll number. The site may also ask for details from your application.
+
+Q: Which website publishes the JnU result?
+A: The official JnU admission site and the notice section of jnu.ac.bd. This page links to the official site but does not publish or hold any result itself.
+
+Q: Is this site affiliated with JnU?
+A: No. This is an independent helper page and is not affiliated with Jagannath University or any university. It only provides a link, so confirm your result and instructions on the official JnU site.
+
+Q: Does this page show the exam date or cut-off?
+A: No. Dates, cut-offs, seat numbers and fees change by cycle and are not stated here. Read them in the official circular and notices published by the university.
+
+Q: Is the result released unit by unit?
+A: The notice for each cycle explains how results are published. Do not assume the order. Check the official notice for your unit before you decide what to do.
+
+Q: What happens after I qualify?
+A: The official notice describes the next stage, which may include choosing a subject, verifying documents and enrolling. Follow the dates and instructions written there.
+
+Q: What if I did not qualify?
+A: Read the official notice about any waiting list or further process. Other universities have their own admission processes, so also keep an eye on their notices and circulars.
+
+Q: The site does not show my roll. What should I do?
+A: Check every digit against your admit card, confirm the result for your unit has been published and wait if the site is busy. If the problem continues, use the contact details in the official notice.
+
+Q: Is there a re-scrutiny option?
+A: If the university offers one, the rules and deadlines are in the official notice. Read them carefully before you act, and do not trust anyone who promises to change marks.
+
+Q: Does this site charge for the result?
+A: No. This page is free and the official result is free to view. Do not pay anyone who claims they can show or change a result for money.
+
